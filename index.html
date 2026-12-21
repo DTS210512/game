@@ -209,6 +209,221 @@
             width: 100vw;
             height: 100vh;
         }
+        #gameRoot {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+        }
+        body.mobile-controls #gameRoot {
+            touch-action: none;
+        }
+        body.mobile-portrait #gameRoot {
+            position: fixed;
+            top: 0;
+            left: 100vw;
+            width: 100vh;
+            height: 100vw;
+            transform: rotate(90deg);
+            transform-origin: top left;
+        }
+        .control-mode-option {
+            display: flex;
+            align-items: flex-start;
+            gap: .65rem;
+            padding: .8rem 1rem;
+            border: 1px solid rgba(255,255,255,.16);
+            border-radius: .75rem;
+            background: rgba(15,23,42,.8);
+            cursor: pointer;
+            text-align: left;
+        }
+        .control-mode-option:has(input:checked) {
+            border-color: #c084fc;
+            box-shadow: 0 0 0 1px rgba(192,132,252,.45);
+        }
+        .control-mode-option input {
+            margin-top: .2rem;
+            accent-color: #c084fc;
+        }
+        fieldset {
+            min-width: 0;
+            padding: 0;
+            border: 0;
+        }
+        #mobileControls, #mobileUtilityControls {
+            display: none;
+        }
+        .mobile-controls #skillBar {
+            gap: .45rem;
+            padding: .45rem;
+            background: rgba(12,14,24,.82);
+        }
+        .mobile-controls #skillControlsPanel {
+            position: absolute;
+            right: 12px;
+            bottom: 10px;
+            width: auto;
+            margin: 0;
+        }
+        .mobile-controls #skillBar > div[id$="Slot"] {
+            width: clamp(4.2rem, 11vw, 6rem);
+            height: clamp(4.2rem, 13vh, 5rem);
+            padding: .35rem;
+            touch-action: none;
+        }
+        .mobile-controls #skillBar > div[id$="Slot"] > span:first-of-type {
+            font-size: 9px;
+        }
+        .mobile-controls #skillBar > div[id$="Slot"] > span:nth-of-type(2) {
+            font-size: 10px;
+        }
+        .mobile-controls #battleHud {
+            padding: 8px;
+        }
+        .mobile-controls #selectScreen > div {
+            max-height: 100%;
+            overflow-y: auto;
+            padding: 12px;
+        }
+        .mobile-controls #selectScreen h1 {
+            margin-bottom: .35rem;
+            font-size: clamp(1.25rem, 4vw, 2rem);
+        }
+        .mobile-controls #selectScreen > div > .inline-block:first-child,
+        .mobile-controls #selectScreen > div > p,
+        .mobile-controls #selectScreen button ul {
+            display: none;
+        }
+        .mobile-controls #selectScreen > div > h1 {
+            margin-bottom: .5rem;
+        }
+        .mobile-controls #selectScreen > div > h1 + p {
+            display: none;
+        }
+        .mobile-controls #selectScreen > div > .mb-5 {
+            margin-bottom: .5rem;
+        }
+        .mobile-controls #selectScreen > div > div.mb-5 {
+            display: inline-flex;
+            align-items: center;
+            gap: .5rem;
+        }
+        .mobile-controls #selectScreen > div > div.mb-5 label {
+            margin: 0;
+        }
+        .mobile-controls #selectScreen fieldset {
+            margin-bottom: .6rem;
+        }
+        .mobile-controls #selectScreen fieldset legend {
+            margin-bottom: .35rem;
+        }
+        .mobile-controls #selectScreen .control-mode-option {
+            padding: .5rem .65rem;
+            font-size: 12px;
+        }
+        .mobile-controls #selectScreen button h2 {
+            margin-bottom: 0;
+            font-size: 1.1rem;
+        }
+        .mobile-controls #selectScreen button > .flex {
+            margin-bottom: .2rem;
+        }
+        .mobile-controls #selectScreen .grid.grid-cols-1 {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: .6rem;
+        }
+        .mobile-controls #selectScreen button.gojo-card,
+        .mobile-controls #selectScreen button.sukuna-card {
+            padding: .75rem;
+        }
+        .mobile-controls #controlHints {
+            display: none;
+        }
+        .mobile-controls #mobileControls {
+            display: block;
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+        }
+        .mobile-controls #mobileUtilityControls {
+            display: flex;
+        }
+        #virtualJoystick {
+            position: absolute;
+            left: max(18px, env(safe-area-inset-left));
+            bottom: max(18px, env(safe-area-inset-bottom));
+            width: 132px;
+            height: 132px;
+            border: 2px solid rgba(255,255,255,.32);
+            border-radius: 50%;
+            background: rgba(15,23,42,.48);
+            box-shadow: inset 0 0 20px rgba(255,255,255,.08);
+            pointer-events: auto;
+            touch-action: none;
+        }
+        #joystickKnob {
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            width: 58px;
+            height: 58px;
+            border: 2px solid rgba(255,255,255,.55);
+            border-radius: 50%;
+            background: rgba(148,163,184,.48);
+            transform: translate(-50%, -50%);
+            pointer-events: none;
+        }
+        #mobileUtilityControls {
+            position: absolute;
+            left: 50%;
+            bottom: 12px;
+            transform: translateX(-50%);
+            gap: 6px;
+            pointer-events: auto;
+        }
+        .mobile-utility-button {
+            min-width: 42px;
+            min-height: 38px;
+            border: 1px solid rgba(255,255,255,.25);
+            border-radius: 12px;
+            background: rgba(15,23,42,.88);
+            color: white;
+            font: 800 10px 'Be Vietnam Pro', sans-serif;
+            touch-action: manipulation;
+        }
+        .mobile-controls #skillBar > div[id$="Slot"].skill-aiming {
+            border-color: #fef08a;
+            box-shadow: 0 0 18px rgba(250,204,21,.55);
+        }
+        @media (max-height: 440px) {
+            .mobile-controls #battleHud {
+                padding: 5px;
+            }
+            .mobile-controls #p1HudBox,
+            .mobile-controls #p2HudBox {
+                padding: .4rem;
+            }
+            .mobile-controls #p1PassiveLabel,
+            .mobile-controls #p2PassiveLabel,
+            .mobile-controls #p1HudBox > .mt-2,
+            .mobile-controls #p2HudBox > .mt-2 {
+                display: none;
+            }
+            #virtualJoystick {
+                width: 108px;
+                height: 108px;
+                left: 12px;
+                bottom: 10px;
+            }
+            #joystickKnob {
+                width: 48px;
+                height: 48px;
+            }
+            #mobileUtilityControls {
+                bottom: 5px;
+            }
+        }
         canvas {
             display: block;
             width: 100%;
@@ -260,6 +475,7 @@
     </style>
 </head>
 <body class="relative overflow-hidden">
+<div id="gameRoot">
 
     <!-- Canvas chính của trận đấu -->
     <canvas id="gameCanvas"></canvas>
@@ -365,7 +581,7 @@
         </div>
 
         <!-- Thanh kỹ năng phía dưới cùng cho Người chơi -->
-        <div class="w-full max-w-3xl mx-auto flex flex-col items-center gap-2">
+        <div id="skillControlsPanel" class="w-full max-w-3xl mx-auto flex flex-col items-center gap-2">
             <div id="skillBar" class="glass-panel rounded-2xl p-2.5 md:p-3 flex items-center gap-3 md:gap-5 pointer-events-auto">
                 <!-- Chiêu 1: Chuột Trái -->
                 <div id="skill1Slot" class="relative w-24 md:w-32 h-16 md:h-20 rounded-xl bg-slate-900/90 border border-white/15 flex flex-col items-center justify-center p-2 overflow-hidden">
@@ -398,6 +614,17 @@
         <div id="controlsToggleHint" class="hidden fixed bottom-4 left-1/2 z-20 -translate-x-1/2 rounded-full bg-black/75 px-4 py-2 text-xs font-bold text-white" style="position:fixed;bottom:1rem;left:50%;transform:translateX(-50%);z-index:20;background:rgba(0,0,0,.75);padding:.5rem 1rem;border-radius:9999px">
             NHẤN L ĐỂ HIỆN ĐIỀU KHIỂN
         </div>
+        <div id="mobileControls">
+            <div id="virtualJoystick" aria-label="Joystick di chuyển">
+                <div id="joystickKnob"></div>
+            </div>
+            <div id="mobileUtilityControls" class="flex">
+                <button class="mobile-utility-button" data-action="domain">LÃNH ĐỊA</button>
+                <button class="mobile-utility-button" data-action="melee">ĐÁNH</button>
+                <button class="mobile-utility-button" data-action="dash">LƯỚT</button>
+                <button class="mobile-utility-button" data-action="shot">CHÚ LỰC</button>
+            </div>
+        </div>
     </div>
 
     <!-- Màn hình Chọn Nhân Vật -->
@@ -420,6 +647,19 @@
                     <option value="hard">Khó</option><option value="extreme">Cực khó</option>
                 </select>
             </div>
+            <fieldset class="mb-5">
+                <legend class="text-sm font-bold text-purple-300 mb-2">Cách điều khiển</legend>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-white">
+                    <label class="control-mode-option">
+                        <input type="radio" name="controlMode" value="computer">
+                        <span><b>Máy tính</b><br><span class="text-xs text-slate-400">WASD, chuột và phím tắt như hiện tại</span></span>
+                    </label>
+                    <label class="control-mode-option">
+                        <input type="radio" name="controlMode" value="mobile">
+                        <span><b>Điện thoại</b><br><span class="text-xs text-slate-400">Xoay ngang, joystick và kéo nút kỹ năng để ngắm</span></span>
+                    </label>
+                </div>
+            </fieldset>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-left">
                 <!-- Thẻ Gojo Satoru -->
                 <button onclick="startGame('gojo')" class="gojo-card rounded-2xl p-6 cursor-pointer group focus:outline-none">
@@ -478,6 +718,7 @@
         </div>
     </div>
 
+</div>
 <script>
 /**
  * ============================================================================
@@ -750,17 +991,19 @@ const sound = new SoundEngine();
 const canvas = document.getElementById('gameCanvas');
 const ctx = canvas.getContext('2d');
 
+let controlMode = window.matchMedia('(pointer: coarse)').matches ? 'mobile' : 'computer';
 let width = window.innerWidth;
 let height = window.innerHeight;
 
 function resizeCanvas() {
-    width = window.innerWidth;
-    height = window.innerHeight;
+    const portraitMobile = controlMode === 'mobile' && window.innerHeight > window.innerWidth;
+    document.body.classList.toggle('mobile-portrait', portraitMobile);
+    width = portraitMobile ? window.innerHeight : window.innerWidth;
+    height = portraitMobile ? window.innerWidth : window.innerHeight;
     canvas.width = width;
     canvas.height = height;
 }
 window.addEventListener('resize', resizeCanvas);
-resizeCanvas();
 
 // Trạng thái game
 let gameState = 'SELECT'; // 'SELECT' | 'PLAYING' | 'GAMEOVER'
@@ -787,6 +1030,29 @@ let shockwaves = [];
 // Trạng thái phím & chuột
 const keys = {};
 const mouse = { x: width / 2, y: height / 2 };
+const touchJoystick = { active: false, pointerId: null, x: 0, y: 0 };
+let skillTouch = null;
+let touchAim = null;
+
+function applyControlMode(mode) {
+    controlMode = mode;
+    document.body.classList.toggle('mobile-controls', mode === 'mobile');
+    document.querySelectorAll('input[name="controlMode"]').forEach(input => {
+        input.checked = input.value === mode;
+    });
+    document.querySelectorAll('#skill1Slot, #skill2Slot, #skill3Slot').forEach((slot, index) => {
+        const label = slot.querySelector('span');
+        label.textContent = mode === 'mobile'
+            ? `KÉO ĐỂ NGẮM • CHIÊU ${index + 1}`
+            : ['CHUỘT TRÁI', 'CHUỘT PHẢI', 'PHÍM [SPACE] • TUYỆT KỸ'][index];
+    });
+    resizeCanvas();
+}
+
+document.querySelectorAll('input[name="controlMode"]').forEach(input => {
+    input.addEventListener('change', () => applyControlMode(input.value));
+});
+applyControlMode(controlMode);
 
 window.addEventListener('keydown', (e) => {
     const k = e.key.toLowerCase();
@@ -834,17 +1100,161 @@ window.addEventListener('keyup', (e) => {
 });
 
 window.addEventListener('mousemove', (e) => {
-    mouse.x = e.clientX;
-    mouse.y = e.clientY;
+    const point = gamePointFromClient(e.clientX, e.clientY);
+    mouse.x = point.x;
+    mouse.y = point.y;
+});
+
+function gamePointFromClient(clientX, clientY) {
+    if (controlMode === 'mobile' && window.innerHeight > window.innerWidth) {
+        return { x: clientY, y: window.innerWidth - clientX };
+    }
+    return { x: clientX, y: clientY };
+}
+
+function pointAlongAim(player, angle, distance = 420) {
+    return {
+        x: Math.max(42, Math.min(width - 42, player.x + Math.cos(angle) * distance)),
+        y: Math.max(112, Math.min(height - 117, player.y + Math.sin(angle) * distance))
+    };
+}
+
+function castTouchSkill(skill, angle) {
+    const player = fighters.find(f => f.isPlayer);
+    if (!player) return;
+    const target = pointAlongAim(player, angle, skill === 3 ? 520 : 460);
+    mouse.x = target.x;
+    mouse.y = target.y;
+    player.aimAngle = angle;
+    if (skill === 1) player.useSkill1(target.x, target.y);
+    if (skill === 2) player.useSkill2(target.x, target.y);
+    if (skill === 3) player.useSkill3(target.x, target.y);
+}
+
+document.querySelectorAll('#skill1Slot, #skill2Slot, #skill3Slot').forEach((slot, index) => {
+    slot.addEventListener('pointerdown', e => {
+        if (controlMode !== 'mobile' || e.pointerType === 'mouse' || gameState !== 'PLAYING') return;
+        const player = fighters.find(f => f.isPlayer);
+        if (!player) return;
+        e.preventDefault();
+        slot.setPointerCapture(e.pointerId);
+        const point = gamePointFromClient(e.clientX, e.clientY);
+        skillTouch = { pointerId: e.pointerId, skill: index + 1, startX: point.x, startY: point.y, angle: player.aimAngle };
+        touchAim = { angle: player.aimAngle, target: pointAlongAim(player, player.aimAngle) };
+        slot.classList.add('skill-aiming');
+    });
+});
+
+window.addEventListener('pointermove', e => {
+    if (skillTouch && e.pointerId === skillTouch.pointerId) {
+        const point = gamePointFromClient(e.clientX, e.clientY);
+        const dx = point.x - skillTouch.startX;
+        const dy = point.y - skillTouch.startY;
+        if (Math.hypot(dx, dy) > 14) {
+            skillTouch.angle = Math.atan2(dy, dx);
+            const player = fighters.find(f => f.isPlayer);
+            if (player) touchAim = { angle: skillTouch.angle, target: pointAlongAim(player, skillTouch.angle) };
+        }
+    }
+    if (touchJoystick.active && e.pointerId === touchJoystick.pointerId) {
+        const point = gamePointFromClient(e.clientX, e.clientY);
+        const dx = point.x - touchJoystick.centerX;
+        const dy = point.y - touchJoystick.centerY;
+        const maxDistance = touchJoystick.maxDistance;
+        const distance = Math.min(maxDistance, Math.hypot(dx, dy));
+        const ratio = Math.hypot(dx, dy) ? distance / Math.hypot(dx, dy) : 0;
+        touchJoystick.x = dx * ratio / maxDistance;
+        touchJoystick.y = dy * ratio / maxDistance;
+        const knob = document.getElementById('joystickKnob');
+        knob.style.left = `calc(50% + ${touchJoystick.x * maxDistance}px)`;
+        knob.style.top = `calc(50% + ${touchJoystick.y * maxDistance}px)`;
+    }
+});
+
+function releaseTouchControls(e, cancelled = false) {
+    if (skillTouch && e.pointerId === skillTouch.pointerId) {
+        const { skill, angle } = skillTouch;
+        document.getElementById(`skill${skill}Slot`).classList.remove('skill-aiming');
+        skillTouch = null;
+        touchAim = null;
+        if (!cancelled && gameState === 'PLAYING') castTouchSkill(skill, angle);
+    }
+    if (touchJoystick.active && e.pointerId === touchJoystick.pointerId) {
+        touchJoystick.active = false;
+        touchJoystick.pointerId = null;
+        touchJoystick.x = 0;
+        touchJoystick.y = 0;
+        const knob = document.getElementById('joystickKnob');
+        knob.style.left = '50%';
+        knob.style.top = '50%';
+    }
+}
+window.addEventListener('pointerup', releaseTouchControls);
+window.addEventListener('pointercancel', e => releaseTouchControls(e, true));
+
+const joystick = document.getElementById('virtualJoystick');
+joystick.addEventListener('pointerdown', e => {
+    if (controlMode !== 'mobile' || e.pointerType === 'mouse' || gameState !== 'PLAYING') return;
+    e.preventDefault();
+    joystick.setPointerCapture(e.pointerId);
+    const bounds = joystick.getBoundingClientRect();
+    const center = gamePointFromClient(bounds.left + bounds.width / 2, bounds.top + bounds.height / 2);
+    touchJoystick.active = true;
+    touchJoystick.pointerId = e.pointerId;
+    touchJoystick.centerX = center.x;
+    touchJoystick.centerY = center.y;
+    touchJoystick.maxDistance = Math.max(20, joystick.clientWidth / 2 - document.getElementById('joystickKnob').offsetWidth / 2 - 2);
+    const point = gamePointFromClient(e.clientX, e.clientY);
+    const dx = point.x - center.x;
+    const dy = point.y - center.y;
+    const angle = Math.atan2(dy, dx);
+    const distance = Math.min(touchJoystick.maxDistance, Math.hypot(dx, dy));
+    touchJoystick.x = Math.cos(angle) * distance / touchJoystick.maxDistance;
+    touchJoystick.y = Math.sin(angle) * distance / touchJoystick.maxDistance;
+    const knob = document.getElementById('joystickKnob');
+    knob.style.left = `calc(50% + ${touchJoystick.x * touchJoystick.maxDistance}px)`;
+    knob.style.top = `calc(50% + ${touchJoystick.y * touchJoystick.maxDistance}px)`;
+});
+
+document.querySelectorAll('.mobile-utility-button').forEach(button => {
+    button.addEventListener('pointerdown', e => {
+        if (controlMode !== 'mobile' || e.pointerType === 'mouse' || gameState !== 'PLAYING') return;
+        e.preventDefault();
+        const player = fighters.find(f => f.isPlayer);
+        if (!player) return;
+        const enemy = fighters.find(f => f !== player);
+        const target = pointAlongAim(player, player.aimAngle);
+        switch (button.dataset.action) {
+            case 'domain':
+                player.expandDomain(enemy);
+                break;
+            case 'melee':
+                player.useMelee();
+                break;
+            case 'dash':
+                player.useDash();
+                break;
+            case 'shot':
+                player.useCursedShot(target.x, target.y);
+                break;
+        }
+    });
 });
 
 // Chặn menu chuột phải mặc định
 window.addEventListener('mouseup', e => { if (e.button === 0) keys.blueHold = false; });
-window.addEventListener('blur', () => { keys.blueHold = false; });
+window.addEventListener('blur', () => {
+    keys.blueHold = false;
+    touchJoystick.active = false;
+    touchJoystick.x = 0;
+    touchJoystick.y = 0;
+    skillTouch = null;
+    touchAim = null;
+});
 window.addEventListener('contextmenu', (e) => e.preventDefault());
 
 window.addEventListener('mousedown', (e) => {
-    if (gameState !== 'PLAYING') return;
+    if (controlMode === 'mobile' || gameState !== 'PLAYING') return;
     const player = fighters.find(f => f.isPlayer);
     if (!player) return;
 
@@ -1086,21 +1496,28 @@ class Fighter {
     handlePlayerInput(dt) {
         let moveX = 0;
         let moveY = 0;
-        if (keys['w'] || keys['arrowup']) moveY -= 1;
-        if (keys['s'] || keys['arrowdown']) moveY += 1;
-        if (keys['a'] || keys['arrowleft']) moveX -= 1;
-        if (keys['d'] || keys['arrowright']) moveX += 1;
+        if (controlMode === 'mobile') {
+            moveX = touchJoystick.x;
+            moveY = touchJoystick.y;
+        } else {
+            if (keys['w'] || keys['arrowup']) moveY -= 1;
+            if (keys['s'] || keys['arrowdown']) moveY += 1;
+            if (keys['a'] || keys['arrowleft']) moveX -= 1;
+            if (keys['d'] || keys['arrowright']) moveX += 1;
+        }
 
         if (moveX !== 0 || moveY !== 0) {
             const len = Math.hypot(moveX, moveY);
-            moveX /= len;
-            moveY /= len;
+            if (controlMode !== 'mobile' || len > 1) {
+                moveX /= len;
+                moveY /= len;
+            }
             const spd = this.charging ? this.speed * 0.35 : this.speed;
             this.x += moveX * spd * dt;
             this.y += moveY * spd * dt;
         }
 
-        if (!this.charging) {
+        if (!this.charging && controlMode !== 'mobile') {
             this.aimAngle = Math.atan2(mouse.y - this.y, mouse.x - this.x);
         }
     }
@@ -2443,6 +2860,25 @@ function drawProjectilesAndHazards() {
 }
 
 function drawEffects() {
+    if (touchAim && controlMode === 'mobile') {
+        const player = fighters.find(f => f.isPlayer && f.hp > 0);
+        if (player) {
+            ctx.save();
+            ctx.strokeStyle = 'rgba(255,255,255,.82)';
+            ctx.setLineDash([8, 7]);
+            ctx.lineWidth = 2;
+            ctx.beginPath();
+            ctx.moveTo(player.x, player.y);
+            ctx.lineTo(touchAim.target.x, touchAim.target.y);
+            ctx.stroke();
+            ctx.setLineDash([]);
+            ctx.beginPath();
+            ctx.arc(touchAim.target.x, touchAim.target.y, 13, 0, Math.PI * 2);
+            ctx.stroke();
+            ctx.restore();
+        }
+    }
+
     // Sóng xung kích
     for (const sw of shockwaves) {
         ctx.save();
