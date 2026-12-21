@@ -1,0 +1,2763 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jujutsu Kaisen: Gojo vs Sukuna</title>
+    <link rel="icon" href="data:,">
+    <style>
+        /* CSS du phong - giu giao dien hoat dong khi khong co Tailwind CDN */
+        .hidden { display: none !important; }
+        .fixed { position: fixed; }
+        .absolute { position: absolute; }
+        .relative { position: relative; }
+        .inset-0 { inset: 0; }
+        .z-10 { z-index: 10; }
+        .z-20 { z-index: 20; }
+        .z-30 { z-index: 30; }
+        .block { display: block; }
+        .inline-block { display: inline-block; }
+        .flex { display: flex; }
+        .grid { display: grid; }
+        .flex-col { flex-direction: column; }
+        .flex-row-reverse { flex-direction: row-reverse; }
+        .items-center { align-items: center; }
+        .items-start { align-items: flex-start; }
+        .justify-center { justify-content: center; }
+        .justify-between { justify-content: space-between; }
+        .justify-end { justify-content: flex-end; }
+        .flex-1 { flex: 1 1 0%; }
+        .grid-cols-1 { grid-template-columns: repeat(1, minmax(0, 1fr)); }
+        .grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        .grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+        .gap-1 { gap: .25rem; }
+        .gap-1\.5 { gap: .375rem; }
+        .gap-2 { gap: .5rem; }
+        .gap-3 { gap: .75rem; }
+        .gap-4 { gap: 1rem; }
+        .gap-5 { gap: 1.25rem; }
+        .gap-6 { gap: 1.5rem; }
+        .gap-12 { gap: 3rem; }
+        .p-2 { padding: .5rem; }
+        .p-2\.5 { padding: .625rem; }
+        .p-3 { padding: .75rem; }
+        .p-4 { padding: 1rem; }
+        .p-6 { padding: 1.5rem; }
+        .p-8 { padding: 2rem; }
+        .px-1\.5 { padding-left: .375rem; padding-right: .375rem; }
+        .px-2 { padding-left: .5rem; padding-right: .5rem; }
+        .px-2\.5 { padding-left: .625rem; padding-right: .625rem; }
+        .px-3 { padding-left: .75rem; padding-right: .75rem; }
+        .px-5 { padding-left: 1.25rem; padding-right: 1.25rem; }
+        .px-6 { padding-left: 1.5rem; padding-right: 1.5rem; }
+        .py-0\.5 { padding-top: .125rem; padding-bottom: .125rem; }
+        .py-1 { padding-top: .25rem; padding-bottom: .25rem; }
+        .py-2 { padding-top: .5rem; padding-bottom: .5rem; }
+        .py-3\.5 { padding-top: .875rem; padding-bottom: .875rem; }
+        .pb-0 { padding-bottom: 0; }
+        .mt-0\.5 { margin-top: .125rem; }
+        .mt-2 { margin-top: .5rem; }
+        .mt-2\.5 { margin-top: .625rem; }
+        .mt-3 { margin-top: .75rem; }
+        .mb-1\.5 { margin-bottom: .375rem; }
+        .mb-2 { margin-bottom: .5rem; }
+        .mb-3 { margin-bottom: .75rem; }
+        .mb-5 { margin-bottom: 1.25rem; }
+        .mb-8 { margin-bottom: 2rem; }
+        .mx-auto { margin-left: auto; margin-right: auto; }
+        .ml-auto { margin-left: auto; }
+        .w-full { width: 100%; }
+        .w-24 { width: 6rem; }
+        .w-28 { width: 7rem; }
+        .w-2\.5 { width: .625rem; }
+        .h-full { height: 100%; }
+        .h-2 { height: .5rem; }
+        .h-2\.5 { height: .625rem; }
+        .h-3\.5 { height: .875rem; }
+        .h-16 { height: 4rem; }
+        .max-w-md { max-width: 28rem; }
+        .max-w-xl { max-width: 36rem; }
+        .max-w-3xl { max-width: 48rem; }
+        .max-w-4xl { max-width: 56rem; }
+        .max-w-6xl { max-width: 72rem; }
+        .rounded { border-radius: .25rem; }
+        .rounded-full { border-radius: 9999px; }
+        .rounded-lg { border-radius: .5rem; }
+        .rounded-xl { border-radius: .75rem; }
+        .rounded-2xl { border-radius: 1rem; }
+        .rounded-3xl { border-radius: 1.5rem; }
+        .border { border-width: 1px; border-style: solid; }
+        .border-l-4 { border-left-width: 4px; border-left-style: solid; }
+        .border-r-4 { border-right-width: 4px; border-right-style: solid; }
+        .border-white\/10 { border-color: rgba(255,255,255,.10); }
+        .border-white\/15 { border-color: rgba(255,255,255,.15); }
+        .border-purple-400\/40 { border-color: rgba(192,132,252,.40); }
+        .border-purple-400\/30 { border-color: rgba(192,132,252,.30); }
+        .border-sky-400\/40 { border-color: rgba(56,189,248,.40); }
+        .border-amber-400\/40 { border-color: rgba(251,191,36,.40); }
+        .bg-black\/50 { background: rgba(0,0,0,.50); }
+        .bg-black\/75 { background: rgba(0,0,0,.75); }
+        .bg-black\/80 { background: rgba(0,0,0,.80); }
+        .bg-slate-800 { background: #1e293b; }
+        .bg-slate-900 { background: #0f172a; }
+        .bg-slate-900\/80 { background: rgba(15,23,42,.80); }
+        .bg-slate-900\/90 { background: rgba(15,23,42,.90); }
+        .bg-purple-500\/20 { background: rgba(168,85,247,.20); }
+        .bg-sky-500\/20 { background: rgba(14,165,233,.20); }
+        .bg-amber-500\/20 { background: rgba(245,158,11,.20); }
+        .bg-emerald-500\/20 { background: rgba(16,185,129,.20); }
+        .bg-rose-500\/20 { background: rgba(244,63,94,.20); }
+        .bg-gradient-to-r { background-image: linear-gradient(to right, var(--tw-gradient-from), var(--tw-gradient-to)); }
+        .from-sky-500 { --tw-gradient-from: #0ea5e9; }
+        .to-cyan-300 { --tw-gradient-to: #67e8f9; }
+        .to-indigo-600 { --tw-gradient-to: #4f46e5; }
+        .from-sky-500.to-indigo-600 { background-image: linear-gradient(to right, #0ea5e9, #4f46e5); }
+        .backdrop-blur-md { backdrop-filter: blur(12px); }
+        .text-left { text-align: left; }
+        .text-center { text-align: center; }
+        .text-right { text-align: right; }
+        .text-xs { font-size: .75rem; }
+        .text-sm { font-size: .875rem; }
+        .text-base { font-size: 1rem; }
+        .text-lg { font-size: 1.125rem; }
+        .text-xl { font-size: 1.25rem; }
+        .text-2xl { font-size: 1.5rem; }
+        .text-3xl { font-size: 1.875rem; }
+        .text-\[10px\] { font-size: 10px; }
+        .text-\[11px\] { font-size: 11px; }
+        .font-medium { font-weight: 500; }
+        .font-bold { font-weight: 700; }
+        .font-extrabold { font-weight: 800; }
+        .font-black { font-weight: 900; }
+        .uppercase { text-transform: uppercase; }
+        .tracking-wide { letter-spacing: .025em; }
+        .tracking-widest { letter-spacing: .1em; }
+        .leading-tight { line-height: 1.25; }
+        .truncate { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+        .text-white { color: #fff; }
+        .text-slate-200 { color: #e2e8f0; }
+        .text-slate-300 { color: #cbd5e1; }
+        .text-slate-400 { color: #94a3b8; }
+        .text-sky-300 { color: #7dd3fc; }
+        .text-cyan-300 { color: #67e8f9; }
+        .text-purple-300 { color: #d8b4fe; }
+        .text-purple-400 { color: #c084fc; }
+        .text-fuchsia-300 { color: #f0abfc; }
+        .text-fuchsia-400 { color: #e879f9; }
+        .text-rose-300 { color: #fda4af; }
+        .text-rose-400 { color: #fb7185; }
+        .text-orange-400 { color: #fb923c; }
+        .text-amber-300 { color: #fcd34d; }
+        .text-emerald-300 { color: #6ee7b7; }
+        .text-emerald-400 { color: #34d399; }
+        .bg-clip-text { -webkit-background-clip: text; background-clip: text; }
+        .text-transparent { color: transparent; }
+        .bg-gradient-to-r.from-sky-300 { background-image: linear-gradient(to right, #7dd3fc, #c084fc, #fb7185); }
+        .overflow-hidden { overflow: hidden; }
+        .pointer-events-none { pointer-events: none; }
+        .pointer-events-auto { pointer-events: auto; }
+        .cursor-pointer { cursor: pointer; }
+        .tabular-nums { font-variant-numeric: tabular-nums; }
+        .opacity-0 { opacity: 0; }
+        .opacity-100 { opacity: 1; }
+        .transition { transition: all .15s ease; }
+        .transition-all { transition-property: all; }
+        .transition-opacity { transition-property: opacity; }
+        .duration-150 { transition-duration: 150ms; }
+        .duration-300 { transition-duration: 300ms; }
+        .scale-95 { transform: scale(.95); }
+        .scale-100 { transform: scale(1); }
+        .shadow-lg { box-shadow: 0 10px 15px rgba(0,0,0,.35); }
+        .space-y-2 > * + * { margin-top: .5rem; }
+        .bottom-0 { bottom: 0; }
+        .left-0 { left: 0; }
+        .from-emerald-400 { --tw-gradient-from: #34d399; }
+        @media (min-width: 640px) {
+            .sm\:flex-row { flex-direction: row; }
+        }
+        @media (min-width: 768px) {
+            .md\:p-4 { padding: 1rem; }
+            .md\:p-6 { padding: 1.5rem; }
+            .md\:p-10 { padding: 2.5rem; }
+            .md\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .md\:gap-5 { gap: 1.25rem; }
+            .md\:gap-12 { gap: 3rem; }
+            .md\:w-32 { width: 8rem; }
+            .md\:w-36 { width: 9rem; }
+            .md\:h-20 { height: 5rem; }
+            .md\:h-4 { height: 1rem; }
+            .md\:text-sm { font-size: .875rem; }
+            .md\:text-xl { font-size: 1.25rem; }
+            .md\:text-2xl { font-size: 1.5rem; }
+            .md\:text-3xl { font-size: 1.875rem; }
+            .md\:text-4xl { font-size: 2.25rem; }
+            .md\:text-5xl { font-size: 3rem; }
+        }
+
+        * {
+            box-sizing: border-box;
+            user-select: none;
+            -webkit-user-select: none;
+        }
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #05050a;
+            color: #ffffff;
+            font-family: 'Be Vietnam Pro', sans-serif;
+            overflow: hidden;
+            width: 100vw;
+            height: 100vh;
+        }
+        canvas {
+            display: block;
+            width: 100%;
+            height: 100%;
+            cursor: crosshair;
+        }
+        .glass-panel {
+            background: rgba(12, 14, 24, 0.78);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+        }
+        .gojo-card {
+            background: linear-gradient(145deg, rgba(14, 30, 56, 0.9), rgba(10, 15, 30, 0.95));
+            border: 2px solid rgba(56, 189, 248, 0.4);
+            transition: all 0.25s cubic-bezier(0.2, 0.8, 0.2, 1);
+        }
+        .gojo-card:hover {
+            transform: translateY(-6px) scale(1.02);
+            border-color: #38bdf8;
+            box-shadow: 0 0 35px rgba(56, 189, 248, 0.45);
+        }
+        .sukuna-card {
+            background: linear-gradient(145deg, rgba(56, 14, 24, 0.9), rgba(25, 8, 12, 0.95));
+            border: 2px solid rgba(244, 63, 94, 0.4);
+            transition: all 0.25s cubic-bezier(0.2, 0.8, 0.2, 1);
+        }
+        .sukuna-card:hover {
+            transform: translateY(-6px) scale(1.02);
+            border-color: #f43f5e;
+            box-shadow: 0 0 35px rgba(244, 63, 94, 0.45);
+        }
+        .text-glow-blue {
+            text-shadow: 0 0 15px rgba(56, 189, 248, 0.8);
+        }
+        .text-glow-red {
+            text-shadow: 0 0 15px rgba(244, 63, 94, 0.8);
+        }
+        .text-glow-purple {
+            text-shadow: 0 0 20px rgba(192, 132, 252, 0.9);
+        }
+        @keyframes pulseGlow {
+            0%, 100% { opacity: 0.85; }
+            50% { opacity: 1; }
+        }
+        .animate-pulse-slow {
+            animation: pulseGlow 2.5s infinite;
+        }
+    </style>
+</head>
+<body class="relative overflow-hidden">
+
+    <!-- Canvas chính của trận đấu -->
+    <canvas id="gameCanvas"></canvas>
+
+    <!-- HUD Giao diện trong trận đấu -->
+    <div id="battleHud" class="hidden pointer-events-none fixed inset-0 flex flex-col justify-between p-4 md:p-6 z-10">
+        <!-- Thanh máu & Nội tại 2 bên trên cùng -->
+        <div class="w-full max-w-6xl mx-auto grid grid-cols-2 gap-4 md:gap-12 items-start">
+            <!-- Bên Trái: Người chơi -->
+            <div class="glass-panel rounded-2xl p-3 md:p-4 border-l-4" id="p1HudBox">
+                <div class="flex justify-between items-center mb-1.5">
+                    <div class="flex items-center gap-2">
+                        <span id="p1Badge" class="px-2 py-0.5 text-[10px] font-black uppercase rounded bg-sky-500/20 text-sky-300 border border-sky-400/40">BẠN</span>
+                        <h2 id="p1Name" class="font-black text-base md:text-xl tracking-wide uppercase">GOJO SATORU</h2>
+                    </div>
+                    <span id="p1HpText" class="font-extrabold text-sm md:text-lg tabular-nums">500 / 500</span>
+                </div>
+                <!-- Thanh máu HP -->
+                <div class="w-full h-3.5 md:h-4 bg-slate-900/90 rounded-full overflow-hidden p-0.5 border border-white/10">
+                    <div id="p1HpBar" class="h-full rounded-full transition-all duration-150 bg-gradient-to-r from-sky-500 to-cyan-300" style="width: 100%;"></div>
+                </div>
+                <!-- Nội tại -->
+                <div class="mt-2.5 flex items-center justify-between text-xs">
+                    <span id="p1PassiveLabel" class="font-bold text-slate-300 flex items-center gap-1.5">
+                        <span id="p1PassiveDot" class="w-2.5 h-2.5 rounded-full bg-cyan-400 shadow-[0_0_8px_#22d3ee]"></span>
+                        <span id="p1PassiveName">Vô Hạ Hạn (Sẵn sàng)</span>
+                    </span>
+                    <div class="w-24 md:w-32 h-2 bg-slate-800 rounded-full overflow-hidden">
+                        <div id="p1PassiveBar" class="h-full bg-cyan-400 transition-all duration-100" style="width: 100%;"></div>
+                    </div>
+                </div>
+                <div class="mt-2 text-[10px] font-black text-cyan-200">
+                    <div class="flex justify-between"><span>LÃNH ĐỊA</span><span id="p1DomainText">0 / 300</span></div>
+                    <div class="h-2 bg-slate-900 rounded-full overflow-hidden border border-cyan-300/30"><div id="p1DomainBar" class="h-full bg-gradient-to-r from-cyan-500 to-violet-400" style="width:0%"></div></div>
+                </div>
+                <!-- Thanh hồi chiêu P1 thu gọn trên HUD -->
+                <div class="mt-2 grid grid-cols-3 gap-1.5 text-[10px] font-bold">
+                    <div class="bg-slate-900/80 rounded px-1.5 py-0.5 border border-white/10 flex justify-between items-center">
+                        <span id="p1HudSkill1Label" class="text-sky-300 truncate">C1</span>
+                        <span id="p1HudSkill1Cd" class="text-emerald-400">OK</span>
+                    </div>
+                    <div class="bg-slate-900/80 rounded px-1.5 py-0.5 border border-white/10 flex justify-between items-center">
+                        <span id="p1HudSkill2Label" class="text-rose-300 truncate">C2</span>
+                        <span id="p1HudSkill2Cd" class="text-emerald-400">OK</span>
+                    </div>
+                    <div class="bg-slate-900/80 rounded px-1.5 py-0.5 border border-white/10 flex justify-between items-center">
+                        <span id="p1HudSkill3Label" class="text-purple-300 truncate">C3</span>
+                        <span id="p1HudSkill3Cd" class="text-emerald-400">OK</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bên Phải: AI Đối thủ -->
+            <div class="glass-panel rounded-2xl p-3 md:p-4 border-r-4 text-right" id="p2HudBox">
+                <div class="flex justify-between items-center mb-1.5 flex-row-reverse">
+                    <div class="flex items-center gap-2 flex-row-reverse">
+                        <span class="px-2 py-0.5 text-[10px] font-black uppercase rounded bg-amber-500/20 text-amber-300 border border-amber-400/40">AI ĐẶC CẤP</span>
+                        <h2 id="p2Name" class="font-black text-base md:text-xl tracking-wide uppercase">RYOMEN SUKUNA</h2>
+                    </div>
+                    <span id="p2HpText" class="font-extrabold text-sm md:text-lg tabular-nums">500 / 500</span>
+                </div>
+                <!-- Thanh máu HP -->
+                <div class="w-full h-3.5 md:h-4 bg-slate-900/90 rounded-full overflow-hidden p-0.5 border border-white/10">
+                    <div id="p2HpBar" class="h-full rounded-full transition-all duration-150 bg-gradient-to-l from-rose-600 to-orange-400 ml-auto" style="width: 100%;"></div>
+                </div>
+                <!-- Nội tại -->
+                <div class="mt-2.5 flex items-center justify-between flex-row-reverse text-xs">
+                    <span id="p2PassiveLabel" class="font-bold text-slate-300 flex items-center gap-1.5 flex-row-reverse">
+                        <span id="p2PassiveDot" class="w-2.5 h-2.5 rounded-full bg-emerald-400 shadow-[0_0_8px_#34d399]"></span>
+                        <span id="p2PassiveName">Phản Chuyển Thuật Thức</span>
+                    </span>
+                    <div class="w-24 md:w-32 h-2 bg-slate-800 rounded-full overflow-hidden">
+                        <div id="p2PassiveBar" class="h-full bg-emerald-400 transition-all duration-100 ml-auto" style="width: 100%;"></div>
+                    </div>
+                </div>
+                <div class="mt-2 text-[10px] font-black text-rose-200">
+                    <div class="flex justify-between"><span>LÃNH ĐỊA</span><span id="p2DomainText">0 / 300</span></div>
+                    <div class="h-2 bg-slate-900 rounded-full overflow-hidden border border-rose-300/30"><div id="p2DomainBar" class="h-full bg-gradient-to-r from-rose-600 to-orange-400 ml-auto" style="width:0%"></div></div>
+                </div>
+                <!-- Thanh hồi chiêu AI trên HUD để người chơi theo dõi -->
+                <div class="mt-2 grid grid-cols-3 gap-1.5 text-[10px] font-bold">
+                    <div class="bg-slate-900/80 rounded px-1.5 py-0.5 border border-white/10 flex justify-between items-center">
+                        <span id="p2HudSkill1Label" class="text-rose-300 truncate">Trảm</span>
+                        <span id="p2HudSkill1Cd" class="text-emerald-400">OK</span>
+                    </div>
+                    <div class="bg-slate-900/80 rounded px-1.5 py-0.5 border border-white/10 flex justify-between items-center">
+                        <span id="p2HudSkill2Label" class="text-orange-300 truncate">Fuga</span>
+                        <span id="p2HudSkill2Cd" class="text-emerald-400">OK</span>
+                    </div>
+                    <div class="bg-slate-900/80 rounded px-1.5 py-0.5 border border-white/10 flex justify-between items-center">
+                        <span id="p2HudSkill3Label" class="text-amber-300 truncate">Thiên Thạch</span>
+                        <span id="p2HudSkill3Cd" class="text-emerald-400">OK</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Thông báo trung tâm (Combo / Hư thức tử / Vô hạ hạn) -->
+        <div id="centerBanner" class="text-center opacity-0 transition-opacity duration-300 transform scale-95">
+            <div id="bannerText" class="inline-block px-6 py-2 rounded-full glass-panel font-black text-lg md:text-2xl tracking-widest uppercase text-purple-300 text-glow-purple border border-purple-400/40">
+                HƯ THỨC: TỬ!
+            </div>
+        </div>
+
+        <!-- Thanh kỹ năng phía dưới cùng cho Người chơi -->
+        <div class="w-full max-w-3xl mx-auto flex flex-col items-center gap-2">
+            <div id="skillBar" class="glass-panel rounded-2xl p-2.5 md:p-3 flex items-center gap-3 md:gap-5 pointer-events-auto">
+                <!-- Chiêu 1: Chuột Trái -->
+                <div id="skill1Slot" class="relative w-24 md:w-32 h-16 md:h-20 rounded-xl bg-slate-900/90 border border-white/15 flex flex-col items-center justify-center p-2 overflow-hidden">
+                    <div id="skill1CdOverlay" class="absolute inset-0 bg-black/75 flex items-center justify-center font-black text-lg text-white hidden">0.0s</div>
+                    <span class="text-[10px] font-bold uppercase tracking-wider text-slate-400">CHUỘT TRÁI</span>
+                    <span id="skill1Name" class="font-extrabold text-xs md:text-sm text-center leading-tight mt-0.5 text-sky-300">Thương (Blue)</span>
+                    <div id="skill1Bar" class="absolute bottom-0 left-0 h-1 bg-sky-400 transition-all duration-75" style="width: 100%;"></div>
+                </div>
+
+                <!-- Chiêu 2: Chuột Phải -->
+                <div id="skill2Slot" class="relative w-24 md:w-32 h-16 md:h-20 rounded-xl bg-slate-900/90 border border-white/15 flex flex-col items-center justify-center p-2 overflow-hidden">
+                    <div id="skill2CdOverlay" class="absolute inset-0 bg-black/75 flex items-center justify-center font-black text-lg text-white hidden">0.0s</div>
+                    <span class="text-[10px] font-bold uppercase tracking-wider text-slate-400">CHUỘT PHẢI</span>
+                    <span id="skill2Name" class="font-extrabold text-xs md:text-sm text-center leading-tight mt-0.5 text-rose-400">Hách (Red)</span>
+                    <div id="skill2Bar" class="absolute bottom-0 left-0 h-1 bg-rose-500 transition-all duration-75" style="width: 100%;"></div>
+                </div>
+
+                <!-- Chiêu 3: Phím E -->
+                <div id="skill3Slot" class="relative w-28 md:w-36 h-16 md:h-20 rounded-xl bg-slate-900/90 border border-purple-400/30 flex flex-col items-center justify-center p-2 overflow-hidden">
+                    <div id="skill3CdOverlay" class="absolute inset-0 bg-black/75 flex items-center justify-center font-black text-lg text-white hidden">0.0s</div>
+                    <span class="text-[10px] font-black uppercase tracking-wider text-amber-300">PHÍM [SPACE] • TUYỆT KỸ</span>
+                    <span id="skill3Name" class="font-extrabold text-xs md:text-sm text-center leading-tight mt-0.5 text-purple-300">Hư Thức: Tử 200%</span>
+                    <div id="skill3Bar" class="absolute bottom-0 left-0 h-1 bg-purple-400 transition-all duration-75" style="width: 100%;"></div>
+                </div>
+            </div>
+            <div id="controlHints" class="text-[11px] md:text-xs text-slate-400 font-medium bg-black/50 px-3 py-1 rounded-full">
+                Di chuyển: <b class="text-white">W A S D</b> • Lãnh địa: <b class="text-fuchsia-300">Q</b> (đủ 300 sát thương gây ra) • Tuyệt kỹ: <b class="text-white">SPACE</b> • Thể thuật: <b class="text-white">F</b> • Lướt thoát: <b class="text-white">R</b> • Chú lực xa: <b class="text-white">G</b> • Ẩn điều khiển: <b class="text-white">L</b> • Ngắm bắn: <b class="text-white">Chuột</b> • Mẹo: Bắn <b class="text-sky-400">Thương</b> + <b class="text-rose-400">Hách</b> chạm nhau để tạo <b class="text-purple-400">Hư Thức: Tử</b>!
+            </div>
+        </div>
+        <div id="controlsToggleHint" class="hidden fixed bottom-4 left-1/2 z-20 -translate-x-1/2 rounded-full bg-black/75 px-4 py-2 text-xs font-bold text-white" style="position:fixed;bottom:1rem;left:50%;transform:translateX(-50%);z-index:20;background:rgba(0,0,0,.75);padding:.5rem 1rem;border-radius:9999px">
+            NHẤN L ĐỂ HIỆN ĐIỀU KHIỂN
+        </div>
+    </div>
+
+    <!-- Màn hình Chọn Nhân Vật -->
+    <div id="selectScreen" class="fixed inset-0 z-20 flex items-center justify-center p-4 bg-black/75 backdrop-blur-md">
+        <div class="max-w-4xl w-full glass-panel rounded-3xl p-6 md:p-10 text-center border border-white/15">
+            <div class="inline-block px-3 py-1 rounded-full bg-purple-500/20 border border-purple-400/40 text-purple-300 text-xs font-extrabold tracking-widest uppercase mb-3">
+                BIẾN CỐ SHIBUYA • ĐỐI KHÁNG CHÚ THUẬT
+            </div>
+            <h1 class="text-3xl md:text-5xl font-black tracking-tight mb-2 bg-gradient-to-r from-sky-300 via-purple-300 to-rose-400 bg-clip-text text-transparent">
+                CHỌN CHÚ THUẬT SƯ CỦA BẠN
+            </h1>
+            <p class="text-slate-400 text-sm md:text-base mb-8 max-w-xl mx-auto">
+                Chọn một nhân vật để điều khiển. Nhân vật còn lại sẽ do AI cấp Đặc Cấp điều khiển chiến đấu sinh tử!
+            </p>
+
+            <div class="mb-5">
+                <label for="aiDifficulty" class="block text-sm font-bold text-purple-300 mb-2">Độ khó AI</label>
+                <select id="aiDifficulty" class="bg-slate-900 border border-purple-400 rounded-xl px-5 py-2 text-white">
+                    <option value="easy">Dễ</option><option value="normal" selected>Thường</option>
+                    <option value="hard">Khó</option><option value="extreme">Cực khó</option>
+                </select>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-left">
+                <!-- Thẻ Gojo Satoru -->
+                <button onclick="startGame('gojo')" class="gojo-card rounded-2xl p-6 cursor-pointer group focus:outline-none">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="px-2.5 py-1 rounded-lg bg-sky-500/20 text-sky-300 text-xs font-black uppercase">ĐẶC CẤP • LỤC NHÃN</span>
+                        <span class="text-xs font-bold text-slate-400 group-hover:text-sky-300 transition">Chọn nhân vật →</span>
+                    </div>
+                    <h2 class="text-2xl md:text-3xl font-black text-white text-glow-blue mb-3">GOJO SATORU</h2>
+                    <ul class="space-y-2 text-xs md:text-sm text-slate-300">
+                        <li><strong class="text-cyan-300">Nội tại - Vô Hạ Hạn:</strong> Chặn hoàn toàn 1 đòn đánh (Hồi 5 giây).</li>
+                        <li><strong class="text-sky-400">[Chuột Trái] Thương (Blue):</strong> Quả cầu hút đối thủ & gây sát thương liên tục.</li>
+                        <li><strong class="text-rose-400">[Chuột Phải] Hách (Red):</strong> Đạn xung kích tốc độ cao đẩy lùi cực mạnh.</li>
+                        <li><strong class="text-purple-400">Hợp Thể Đặc Biệt:</strong> Bắn Thương và Hách va chạm nhau tạo vụ nổ <b>Hư Thức: Tử</b>!</li>
+                        <li><strong class="text-fuchsia-400">[Space] Hư Thức: Tử 200%:</strong> Vận năng lượng 1.2s phóng chùm cầu tím hủy diệt.</li>
+                         <li><strong class="text-cyan-300">[Q] Vô Lượng Không Xứ:</strong> Gây đủ 300 sát thương; lãnh địa gây 20 sát thương liên tục.</li>
+                    </ul>
+                </button>
+
+                <!-- Thẻ Ryomen Sukuna -->
+                <button onclick="startGame('sukuna')" class="sukuna-card rounded-2xl p-6 cursor-pointer group focus:outline-none">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="px-2.5 py-1 rounded-lg bg-rose-500/20 text-rose-300 text-xs font-black uppercase">VUA NGUYỀN HỒN</span>
+                        <span class="text-xs font-bold text-slate-400 group-hover:text-rose-300 transition">Chọn nhân vật →</span>
+                    </div>
+                    <h2 class="text-2xl md:text-3xl font-black text-white text-glow-red mb-3">RYOMEN SUKUNA</h2>
+                    <ul class="space-y-2 text-xs md:text-sm text-slate-300">
+                        <li><strong class="text-emerald-400">Nội tại - Phản Chuyển Thuật Thức:</strong> Tự động hồi <b>+10 HP</b> mỗi 5 giây.</li>
+                        <li><strong class="text-rose-400">[Chuột Trái] Trảm Không Gian:</strong> Hai lưỡi liềm đen trắng mỏng, lớn, chém nối tiếp.</li>
+                        <li><strong class="text-orange-400">[Chuột Phải] Khai: Cung Lửa (Fuga):</strong> Bắn mũi tên lửa bùng nổ cột hỏa ngục diện rộng.</li>
+                        <li><strong class="text-amber-400">[Space] Triệu Hồi Thiên Thạch:</strong> Gọi thiên thạch khổng lồ giáng xuống gây chấn động toàn bản đồ.</li>
+                         <li><strong class="text-rose-300">[Q] Phục Ma Ngự Trù:</strong> Gây đủ 300 sát thương; trảm không gian ngẫu nhiên gây 15 sát thương mỗi nhát.</li>
+                    </ul>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Màn hình Kết Thúc Trận Đấu -->
+    <div id="gameOverScreen" class="hidden fixed inset-0 z-30 flex items-center justify-center p-4 bg-black/80 backdrop-blur-md">
+        <div class="max-w-md w-full glass-panel rounded-3xl p-8 text-center border border-white/15">
+            <div id="resultBadge" class="inline-block px-3 py-1 rounded-full text-xs font-black uppercase tracking-widest mb-3 bg-sky-500/20 text-sky-300">
+                TRẬN CHIẾN KẾT THÚC
+            </div>
+            <h2 id="winnerTitle" class="text-3xl md:text-4xl font-black mb-2 uppercase">GOJO CHIẾN THẮNG!</h2>
+            <p id="winnerSubtitle" class="text-slate-400 text-sm mb-8">
+                "Trên trời dưới đất, duy ngã độc tôn."
+            </p>
+            <div class="flex flex-col sm:flex-row gap-3 justify-center">
+                <button onclick="restartSameCharacter()" class="flex-1 py-3.5 px-5 rounded-xl font-extrabold text-sm bg-gradient-to-r from-sky-500 to-indigo-600 hover:from-sky-400 hover:to-indigo-500 text-white shadow-lg transition cursor-pointer">
+                    Đấu Lại Ngay
+                </button>
+                <button onclick="returnToSelect()" class="flex-1 py-3.5 px-5 rounded-xl font-extrabold text-sm bg-slate-800 hover:bg-slate-700 border border-white/15 text-slate-200 transition cursor-pointer">
+                    Đổi Nhân Vật
+                </button>
+            </div>
+        </div>
+    </div>
+
+<script>
+/**
+ * ============================================================================
+ * 1. HỆ THỐNG ÂM THANH TỔNG HỢP (WEB AUDIO API) - KHÔNG CẦN FILE NGOÀI
+ * ============================================================================
+ */
+class SoundEngine {
+    constructor() {
+        this.ctx = null;
+    }
+
+    init() {
+        if (!this.ctx) {
+            const AudioCtx = window.AudioContext || window.webkitAudioContext;
+            this.ctx = new AudioCtx();
+        }
+        if (this.ctx.state === 'suspended') {
+            this.ctx.resume();
+        }
+    }
+
+    // Âm thanh bắn Thương (Blue) - tiếng hút không gian trầm xoáy
+    playBlue() {
+        this.init();
+        const now = this.ctx.currentTime;
+        const osc = this.ctx.createOscillator();
+        const gain = this.ctx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(140, now);
+        osc.frequency.exponentialRampToValueAtTime(420, now + 0.35);
+        gain.gain.setValueAtTime(0.22, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.4);
+        osc.connect(gain);
+        gain.connect(this.ctx.destination);
+        osc.start(now);
+        osc.stop(now + 0.4);
+    }
+
+    // Âm thanh bắn Hách (Red) - tiếng xung kích đẩy mạnh sắc bén
+    playRed() {
+        this.init();
+        const now = this.ctx.currentTime;
+        const osc = this.ctx.createOscillator();
+        const gain = this.ctx.createGain();
+        osc.type = 'sawtooth';
+        osc.frequency.setValueAtTime(520, now);
+        osc.frequency.exponentialRampToValueAtTime(95, now + 0.3);
+        gain.gain.setValueAtTime(0.25, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.32);
+        osc.connect(gain);
+        gain.connect(this.ctx.destination);
+        osc.start(now);
+        osc.stop(now + 0.32);
+    }
+
+    // Âm thanh vận năng lượng Hư Thức: Tử 200% (1.2s trầm bổng vang dội đặc trưng)
+    playPurpleCharge() {
+        this.init();
+        const now = this.ctx.currentTime;
+
+        // Tầng trầm hội tụ (Sub-bass rising)
+        const subOsc = this.ctx.createOscillator();
+        const subGain = this.ctx.createGain();
+        subOsc.type = 'sawtooth';
+        subOsc.frequency.setValueAtTime(55, now);
+        subOsc.frequency.exponentialRampToValueAtTime(220, now + 1.2);
+        subGain.gain.setValueAtTime(0.05, now);
+        subGain.gain.linearRampToValueAtTime(0.28, now + 1.15);
+        subGain.gain.exponentialRampToValueAtTime(0.001, now + 1.25);
+        subOsc.connect(subGain);
+        subGain.connect(this.ctx.destination);
+        subOsc.start(now);
+        subOsc.stop(now + 1.25);
+
+        // Tầng cộng hưởng cao (Crystalline harmonic shimmer)
+        const highOsc = this.ctx.createOscillator();
+        const highGain = this.ctx.createGain();
+        highOsc.type = 'sine';
+        highOsc.frequency.setValueAtTime(440, now);
+        highOsc.frequency.exponentialRampToValueAtTime(1320, now + 1.2);
+        highGain.gain.setValueAtTime(0.02, now);
+        highGain.gain.linearRampToValueAtTime(0.2, now + 1.1);
+        highGain.gain.exponentialRampToValueAtTime(0.001, now + 1.25);
+        highOsc.connect(highGain);
+        highGain.connect(this.ctx.destination);
+        highOsc.start(now);
+        highOsc.stop(now + 1.25);
+    }
+
+    // Âm thanh giải phóng Hư Thức: Tử (Vụ nổ không gian uy lực)
+    playPurpleRelease() {
+        this.init();
+        const now = this.ctx.currentTime;
+
+        const osc = this.ctx.createOscillator();
+        const gain = this.ctx.createGain();
+        osc.type = 'triangle';
+        osc.frequency.setValueAtTime(260, now);
+        osc.frequency.exponentialRampToValueAtTime(32, now + 0.85);
+        gain.gain.setValueAtTime(0.45, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.9);
+        osc.connect(gain);
+        gain.connect(this.ctx.destination);
+        osc.start(now);
+        osc.stop(now + 0.9);
+
+        // Nhiễu trắng vụ nổ không gian
+        const bufferSize = this.ctx.sampleRate * 0.75;
+        const buffer = this.ctx.createBuffer(1, bufferSize, this.ctx.sampleRate);
+        const data = buffer.getChannelData(0);
+        for (let i = 0; i < bufferSize; i++) {
+            data[i] = (Math.random() * 2 - 1) * Math.exp(-i / (this.ctx.sampleRate * 0.25));
+        }
+        const noise = this.ctx.createBufferSource();
+        noise.buffer = buffer;
+        const noiseGain = this.ctx.createGain();
+        noiseGain.gain.setValueAtTime(0.35, now);
+        noiseGain.gain.exponentialRampToValueAtTime(0.001, now + 0.75);
+        noise.connect(noiseGain);
+        noiseGain.connect(this.ctx.destination);
+        noise.start(now);
+    }
+
+    playDomainExpansion(type) {
+        this.init();
+        const now = this.ctx.currentTime;
+        const gojo = type === 'gojo';
+        // Âm thanh mở lãnh địa riêng cho từng nhân vật, tạo hoàn toàn bằng Web Audio.
+        if (gojo) {
+            // Gojo: âm ngân trong, cao dần như không gian mở rộng.
+            const pad = this.ctx.createOscillator();
+            const padGain = this.ctx.createGain();
+            const shimmer = this.ctx.createOscillator();
+            const shimmerGain = this.ctx.createGain();
+            pad.type = 'sine';
+            pad.frequency.setValueAtTime(110, now);
+            pad.frequency.exponentialRampToValueAtTime(880, now + 1.25);
+            padGain.gain.setValueAtTime(0.001, now);
+            padGain.gain.linearRampToValueAtTime(0.22, now + 0.22);
+            padGain.gain.exponentialRampToValueAtTime(0.001, now + 2.0);
+            shimmer.type = 'triangle';
+            shimmer.frequency.setValueAtTime(660, now + 0.12);
+            shimmer.frequency.exponentialRampToValueAtTime(1760, now + 1.35);
+            shimmerGain.gain.setValueAtTime(0.001, now);
+            shimmerGain.gain.linearRampToValueAtTime(0.11, now + 0.45);
+            shimmerGain.gain.exponentialRampToValueAtTime(0.001, now + 1.8);
+            pad.connect(padGain); padGain.connect(this.ctx.destination);
+            shimmer.connect(shimmerGain); shimmerGain.connect(this.ctx.destination);
+            pad.start(now); pad.stop(now + 2.05);
+            shimmer.start(now); shimmer.stop(now + 1.85);
+        } else {
+            // Sukuna: âm trầm dữ dội kèm tiếng chém xé gió.
+            const bass = this.ctx.createOscillator();
+            const bassGain = this.ctx.createGain();
+            const cut = this.ctx.createOscillator();
+            const cutGain = this.ctx.createGain();
+            bass.type = 'sawtooth';
+            bass.frequency.setValueAtTime(48, now);
+            bass.frequency.exponentialRampToValueAtTime(185, now + 0.65);
+            bass.frequency.exponentialRampToValueAtTime(34, now + 1.55);
+            bassGain.gain.setValueAtTime(0.001, now);
+            bassGain.gain.linearRampToValueAtTime(0.3, now + 0.12);
+            bassGain.gain.exponentialRampToValueAtTime(0.001, now + 1.7);
+            cut.type = 'square';
+            cut.frequency.setValueAtTime(920, now + 0.28);
+            cut.frequency.exponentialRampToValueAtTime(95, now + 0.95);
+            cutGain.gain.setValueAtTime(0.001, now);
+            cutGain.gain.linearRampToValueAtTime(0.13, now + 0.32);
+            cutGain.gain.exponentialRampToValueAtTime(0.001, now + 1.05);
+            bass.connect(bassGain); bassGain.connect(this.ctx.destination);
+            cut.connect(cutGain); cutGain.connect(this.ctx.destination);
+            bass.start(now); bass.stop(now + 1.75);
+            cut.start(now); cut.stop(now + 1.1);
+        }
+    }
+
+    // Âm thanh Vô Hạ Hạn chặn đòn
+    playInfinityBlock() {
+        this.init();
+        const now = this.ctx.currentTime;
+        const osc = this.ctx.createOscillator();
+        const gain = this.ctx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(880, now);
+        osc.frequency.exponentialRampToValueAtTime(1480, now + 0.18);
+        gain.gain.setValueAtTime(0.22, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.22);
+        osc.connect(gain);
+        gain.connect(this.ctx.destination);
+        osc.start(now);
+        osc.stop(now + 0.22);
+    }
+
+    // Âm thanh Trảm Không Gian của Sukuna
+    playSlash() {
+        this.init();
+        const now = this.ctx.currentTime;
+        const osc = this.ctx.createOscillator();
+        const gain = this.ctx.createGain();
+        osc.type = 'sawtooth';
+        osc.frequency.setValueAtTime(950, now);
+        osc.frequency.exponentialRampToValueAtTime(180, now + 0.14);
+        gain.gain.setValueAtTime(0.18, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.15);
+        osc.connect(gain);
+        gain.connect(this.ctx.destination);
+        osc.start(now);
+        osc.stop(now + 0.15);
+    }
+
+    // Âm thanh bắn Cung Lửa Fuga
+    playFugaShoot() {
+        this.init();
+        const now = this.ctx.currentTime;
+        const osc = this.ctx.createOscillator();
+        const gain = this.ctx.createGain();
+        osc.type = 'square';
+        osc.frequency.setValueAtTime(320, now);
+        osc.frequency.exponentialRampToValueAtTime(640, now + 0.25);
+        gain.gain.setValueAtTime(0.18, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.28);
+        osc.connect(gain);
+        gain.connect(this.ctx.destination);
+        osc.start(now);
+        osc.stop(now + 0.28);
+    }
+
+    // Âm thanh nổ Thiên Thạch & Fuga
+    playMeteorImpact() {
+        this.init();
+        const now = this.ctx.currentTime;
+        const osc = this.ctx.createOscillator();
+        const gain = this.ctx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(130, now);
+        osc.frequency.exponentialRampToValueAtTime(28, now + 0.7);
+        gain.gain.setValueAtTime(0.45, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.75);
+        osc.connect(gain);
+        gain.connect(this.ctx.destination);
+        osc.start(now);
+        osc.stop(now + 0.75);
+    }
+
+    // Âm thanh Phản Chuyển Thuật Thức hồi máu
+    playHeal() {
+        this.init();
+        const now = this.ctx.currentTime;
+        const osc = this.ctx.createOscillator();
+        const gain = this.ctx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(523.25, now);
+        osc.frequency.setValueAtTime(659.25, now + 0.08);
+        gain.gain.setValueAtTime(0.14, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.25);
+        osc.connect(gain);
+        gain.connect(this.ctx.destination);
+        osc.start(now);
+        osc.stop(now + 0.25);
+    }
+}
+
+const sound = new SoundEngine();
+
+/**
+ * ============================================================================
+ * 2. CẤU HÌNH & BIẾN TOÀN CỤC CỦA GAME
+ * ============================================================================
+ */
+const canvas = document.getElementById('gameCanvas');
+const ctx = canvas.getContext('2d');
+
+let width = window.innerWidth;
+let height = window.innerHeight;
+
+function resizeCanvas() {
+    width = window.innerWidth;
+    height = window.innerHeight;
+    canvas.width = width;
+    canvas.height = height;
+}
+window.addEventListener('resize', resizeCanvas);
+resizeCanvas();
+
+// Trạng thái game
+let gameState = 'SELECT'; // 'SELECT' | 'PLAYING' | 'GAMEOVER'
+let aiDifficulty = 'normal';
+const difficultySettings = {
+    easy: { reaction: 1.65, speed: 0.72, aim: 65, dodge: 0.35 },
+    normal: { reaction: 1, speed: 1, aim: 32, dodge: 1 },
+    hard: { reaction: 0.65, speed: 1.12, aim: 14, dodge: 1.3 },
+    extreme: { reaction: 0.38, speed: 1.22, aim: 5, dodge: 1.65 }
+};
+let selectedChar = 'gojo';
+let lastTime = 0;
+let screenShake = 0;
+let bannerTimer = 0;
+
+// Danh sách thực thể trên sân
+let fighters = [];
+let projectiles = [];
+let hazards = [];     // Thiên thạch cảnh báo, cột lửa Fuga, vụ nổ Hư Thức Tử
+let particles = [];
+let floatingTexts = [];
+let shockwaves = [];
+
+// Trạng thái phím & chuột
+const keys = {};
+const mouse = { x: width / 2, y: height / 2 };
+
+window.addEventListener('keydown', (e) => {
+    const k = e.key.toLowerCase();
+    keys[k] = true;
+    if (gameState === 'PLAYING' && (e.code === 'Space' || k === ' ')) {
+        e.preventDefault();
+        const player = fighters.find(f => f.isPlayer);
+        if (player) player.useSkill3(mouse.x, mouse.y);
+    }
+    if (gameState === 'PLAYING' && k === 'q') {
+        const player = fighters.find(f => f.isPlayer);
+        if (player) player.expandDomain(fighters.find(f => f !== player));
+    }
+    if (gameState === 'PLAYING' && k === 'f' && !e.repeat) {
+        const player = fighters.find(f => f.isPlayer);
+        if (player) player.useMelee();
+    }
+    if (gameState === 'PLAYING' && k === 'g' && !e.repeat) {
+        const player = fighters.find(f => f.isPlayer);
+        if (player) player.useCursedShot(mouse.x, mouse.y);
+    }
+    if (gameState === 'PLAYING' && k === 'r' && !e.repeat) {
+        const player = fighters.find(f => f.isPlayer);
+        if (player) player.useDash();
+    }
+    if (gameState === 'PLAYING' && k === 'l' && !e.repeat) {
+        toggleControls();
+    }
+});
+
+function toggleControls(forceHidden) {
+    const skillBar = document.getElementById('skillBar');
+    const hints = document.getElementById('controlHints');
+    const toggleHint = document.getElementById('controlsToggleHint');
+    const shouldHide = forceHidden === undefined
+        ? !skillBar.classList.contains('hidden')
+        : forceHidden;
+    skillBar.classList.toggle('hidden', shouldHide);
+    hints.classList.toggle('hidden', shouldHide);
+    toggleHint.classList.toggle('hidden', !shouldHide);
+}
+
+window.addEventListener('keyup', (e) => {
+    keys[e.key.toLowerCase()] = false;
+});
+
+window.addEventListener('mousemove', (e) => {
+    mouse.x = e.clientX;
+    mouse.y = e.clientY;
+});
+
+// Chặn menu chuột phải mặc định
+window.addEventListener('mouseup', e => { if (e.button === 0) keys.blueHold = false; });
+window.addEventListener('blur', () => { keys.blueHold = false; });
+window.addEventListener('contextmenu', (e) => e.preventDefault());
+
+window.addEventListener('mousedown', (e) => {
+    if (gameState !== 'PLAYING') return;
+    const player = fighters.find(f => f.isPlayer);
+    if (!player) return;
+
+    if (e.button === 0) {
+        keys.blueHold = true;
+        player.useSkill1(mouse.x, mouse.y);
+    } else if (e.button === 2) {
+        player.useSkill2(mouse.x, mouse.y);
+    }
+});
+
+/**
+ * ============================================================================
+ * 3. LỚP NHÂN VẬT (GOJO SATORU & RYOMEN SUKUNA)
+ * ============================================================================
+ */
+class Fighter {
+    constructor(type, isPlayer, x, y) {
+        this.type = type; // 'gojo' | 'sukuna'
+        this.isPlayer = isPlayer;
+        this.x = x;
+        this.y = y;
+        this.vx = 0;
+        this.vy = 0;
+        this.radius = 24;
+        this.maxHp = 500;
+        this.hp = 500;
+        this.speed = type === 'gojo' ? 275 : 285;
+        this.aimAngle = isPlayer ? 0 : Math.PI;
+
+        // Trạng thái vận chiêu (Charge)
+        this.charging = false;
+        this.chargeTimer = 0;
+        this.chargeMax = 1.2;
+        this.chargeTargetX = x;
+        this.chargeTargetY = y;
+
+        // Lãnh địa: tích từ sát thương gây ra, tối đa 300.
+        this.domainCharge = 0;
+        this.domainMaxCharge = 300;
+        this.domainActive = false;
+        this.domainTimer = 0;
+        this.domainDuration = 7.5;
+        this.domainDamageTimer = 0;
+        this.domainCooldown = 0;
+        this.domainSlashIndex = 0;
+        this.domainStunTimer = 0; // Bị khóa di chuyển khi trúng Vô Lượng Không Xứ
+        this.domainSkillLockTimer = 0; // Gojo chỉ được dùng Hách trong 20 giây sau khi mở lãnh địa
+        this.meleeCooldown = 0;
+        this.meleeSwingTimer = 0;
+        this.meleeHitPending = false;
+        this.cursedShotCooldown = 0;
+        this.dashCooldown = 0;
+        this.dashMaxCooldown = 3.2;
+        this.dashVisualTimer = 0;
+
+        // Nội tại (Passive)
+        if (this.type === 'gojo') {
+            this.infinityReady = true;
+            this.infinityCooldown = 0;
+            this.infinityMaxCd = 5.0; // Hồi 5s
+        } else {
+            this.rctTimer = 0;
+            this.rctInterval = 5.0; // Hồi 10 máu mỗi 5s
+        }
+
+        // Hồi chiêu kỹ năng (Cooldowns) - AI có thời gian hồi chiêu dài hơn chút & độ trễ hành động để tránh spam
+        this.cd1 = isPlayer ? 0 : 1.0;
+        this.maxCd1 = isPlayer
+            ? (type === 'gojo' ? 2.5 : 1.2)
+            : (type === 'gojo' ? 3.5 : 2.9);
+
+        this.cd2 = isPlayer ? 0 : 2.0;
+        this.maxCd2 = isPlayer
+            ? (type === 'gojo' ? 2.0 : 4.5)
+            : (type === 'gojo' ? 2.8 : 5.8);
+
+        this.cd3 = isPlayer ? 0 : 4.5;
+        this.maxCd3 = isPlayer
+            ? (type === 'gojo' ? 12.0 : 11.0)
+            : (type === 'gojo' ? 12.5 : 11.5);
+
+        // Biến hỗ trợ AI thông minh & chống spam chiêu
+        this.aiMoveTimer = 0;
+        this.aiStrafeDir = 1;
+        const difficulty = difficultySettings[aiDifficulty];
+        this.aiGlobalActionDelay = 1.1 * difficulty.reaction; // Độ trễ phản xạ tối thiểu giữa các lần tung chiêu
+        this.aiComboBlueTimer = 0;       // Bộ đếm canh thời gian bắn Hách sau Thương
+        this.aiComboTargetX = 0;
+        this.aiComboTargetY = 0;
+    }
+
+    update(dt, enemy) {
+        if (this.hp <= 0) return;
+
+        if (this.domainCooldown > 0) this.domainCooldown = Math.max(0, this.domainCooldown - dt);
+        if (this.domainStunTimer > 0) this.domainStunTimer = Math.max(0, this.domainStunTimer - dt);
+        if (this.domainSkillLockTimer > 0) this.domainSkillLockTimer = Math.max(0, this.domainSkillLockTimer - dt);
+        this.meleeCooldown = Math.max(0, this.meleeCooldown - dt);
+        this.cursedShotCooldown = Math.max(0, this.cursedShotCooldown - dt);
+        this.dashCooldown = Math.max(0, this.dashCooldown - dt);
+        this.dashVisualTimer = Math.max(0, this.dashVisualTimer - dt);
+        if (this.meleeSwingTimer > 0) {
+            this.meleeSwingTimer = Math.max(0, this.meleeSwingTimer - dt);
+            if (this.meleeSwingTimer === 0 && this.meleeHitPending) {
+                this.meleeHitPending = false;
+                this.resolveMelee();
+            }
+        }
+        if (this.domainActive) {
+            this.domainTimer -= dt;
+            this.vx = 0;
+            this.vy = 0;
+            this.domainDamageTimer -= dt;
+            if (this.domainDamageTimer <= 0 && enemy && enemy.hp > 0) {
+                if (this.type === 'gojo') {
+                    this.domainDamageTimer = 0.6;
+                    dealDamage(this, enemy, 20, this.x, this.y, 0);
+                    for (let n = 0; n < 7; n++) spawnParticle(enemy.x, enemy.y, '#a5f3fc', 125, 0.5);
+                } else {
+                    this.domainDamageTimer = 0.48;
+                    const spread = 125;
+                    const x = Math.max(50, Math.min(width - 50, enemy.x + (Math.random() - 0.5) * spread * 2));
+                    const y = Math.max(100, Math.min(height - 95, enemy.y + (Math.random() - 0.5) * spread * 2));
+                    hazards.push({
+                        kind: 'domain_slash',
+                        owner: this,
+                        x,
+                        y,
+                        angle: Math.random() * Math.PI * 2,
+                        radius: 78,
+                        timer: 0.14,
+                        maxTimer: 0.14,
+                        damage: 15,
+                        hit: false
+                    });
+                    this.domainSlashIndex++;
+                }
+            }
+            if (this.domainTimer <= 0) {
+                this.domainActive = false;
+                this.domainCooldown = 8;
+                hazards = hazards.filter(h => h.kind !== 'domain_slash' || h.owner !== this);
+                showBanner("LÃNH ĐỊA KẾT THÚC!", this.type === 'gojo' ? '#a5f3fc' : '#fda4af');
+            }
+        }
+
+        // Giảm hồi chiêu kỹ năng
+        if (this.cd1 > 0) this.cd1 = Math.max(0, this.cd1 - dt);
+        if (this.cd2 > 0) this.cd2 = Math.max(0, this.cd2 - dt);
+        if (this.cd3 > 0) this.cd3 = Math.max(0, this.cd3 - dt);
+
+        // Xử lý Nội tại
+        if (this.type === 'gojo') {
+            if (!this.infinityReady) {
+                this.infinityCooldown -= dt;
+                if (this.infinityCooldown <= 0) {
+                    this.infinityReady = true;
+                    this.infinityCooldown = 0;
+                    spawnFloatingText(this.x, this.y - 38, "VÔ HẠ HẠN HỒI PHỤC!", "#38bdf8", 13);
+                    shockwaves.push({ x: this.x, y: this.y, r: 10, maxR: 55, color: '#38bdf8', alpha: 0.8 });
+                }
+            }
+        } else {
+            // Nội tại Sukuna: Phản Chuyển Thuật Thức (+10 HP mỗi 5s)
+            this.rctTimer += dt;
+            if (this.rctTimer >= this.rctInterval) {
+                this.rctTimer = 0;
+                if (this.hp < this.maxHp) {
+                    const healAmt = Math.min(10, this.maxHp - this.hp);
+                    this.hp += healAmt;
+                    sound.playHeal();
+                    spawnFloatingText(this.x, this.y - 35, `+${healAmt} HP (Phản Chuyển)`, "#34d399", 14);
+                    for (let i = 0; i < 14; i++) {
+                        spawnParticle(this.x, this.y, '#34d399', 90, 0.6);
+                    }
+                }
+            }
+        }
+
+        // Xử lý đang vận chiêu (Hư Thức: Tử 200% của Gojo)
+        if (this.charging) {
+            this.chargeTimer += dt;
+            // Hút hạt năng lượng xanh và đỏ vào tâm
+            if (Math.random() < 0.85) {
+                const ang = Math.random() * Math.PI * 2;
+                const dist = 70 + Math.random() * 60;
+                const isBlue = Math.random() < 0.5;
+                particles.push({
+                    x: this.x + Math.cos(ang) * dist,
+                    y: this.y + Math.sin(ang) * dist,
+                    vx: -Math.cos(ang) * 140,
+                    vy: -Math.sin(ang) * 140,
+                    size: 4 + Math.random() * 3,
+                    color: isBlue ? '#38bdf8' : '#f43f5e',
+                    life: 0.45,
+                    maxLife: 0.45
+                });
+            }
+
+            if (this.isPlayer) {
+                this.aimAngle = Math.atan2(mouse.y - this.y, mouse.x - this.x);
+                this.chargeTargetX = mouse.x;
+                this.chargeTargetY = mouse.y;
+            } else if (enemy) {
+                this.aimAngle = Math.atan2(enemy.y - this.y, enemy.x - this.x);
+            }
+
+            if (this.chargeTimer >= this.chargeMax) {
+                this.charging = false;
+                this.fireHollowPurple200();
+            }
+        }
+
+        // Điều khiển di chuyển
+        if (!this.domainActive && this.domainStunTimer <= 0) {
+            if (this.isPlayer) {
+                this.handlePlayerInput(dt);
+            } else {
+                this.handleAI(dt, enemy);
+            }
+        } else {
+            this.vx = 0;
+            this.vy = 0;
+        }
+
+        // Áp dụng vận tốc & ma sát đẩy lùi
+        this.x += this.vx * dt;
+        this.y += this.vy * dt;
+        this.vx *= Math.pow(0.05, dt);
+        this.vy *= Math.pow(0.05, dt);
+
+        // Giới hạn trong đấu trường Shibuya
+        const pad = 42;
+        this.x = Math.max(pad, Math.min(width - pad, this.x));
+        this.y = Math.max(pad + 70, Math.min(height - pad - 75, this.y));
+    }
+
+    handlePlayerInput(dt) {
+        let moveX = 0;
+        let moveY = 0;
+        if (keys['w'] || keys['arrowup']) moveY -= 1;
+        if (keys['s'] || keys['arrowdown']) moveY += 1;
+        if (keys['a'] || keys['arrowleft']) moveX -= 1;
+        if (keys['d'] || keys['arrowright']) moveX += 1;
+
+        if (moveX !== 0 || moveY !== 0) {
+            const len = Math.hypot(moveX, moveY);
+            moveX /= len;
+            moveY /= len;
+            const spd = this.charging ? this.speed * 0.35 : this.speed;
+            this.x += moveX * spd * dt;
+            this.y += moveY * spd * dt;
+        }
+
+        if (!this.charging) {
+            this.aimAngle = Math.atan2(mouse.y - this.y, mouse.x - this.x);
+        }
+    }
+
+    handleAI(dt, enemy) {
+        if (!enemy || enemy.hp <= 0) return;
+
+        const dx = enemy.x - this.x;
+        const dy = enemy.y - this.y;
+        const dist = Math.hypot(dx, dy);
+        this.aimAngle = Math.atan2(dy, dx);
+
+        const difficulty = difficultySettings[aiDifficulty];
+        this.aiMoveTimer -= dt;
+        if (this.aiMoveTimer <= 0) {
+            this.aiMoveTimer = 0.8 + Math.random() * 1.1;
+            this.aiStrafeDir = Math.random() < 0.5 ? 1 : -1;
+        }
+
+        // AI né đạn nguy hiểm gần kề
+        let dodgeX = 0, dodgeY = 0;
+        for (const p of projectiles) {
+            if (p.owner !== this) {
+                const pdx = this.x - p.x;
+                const pdy = this.y - p.y;
+                const pdist = Math.hypot(pdx, pdy);
+                if (pdist < 170 && pdist > 0) {
+                    dodgeX += (pdx / pdist) * 1.6 * difficulty.dodge;
+                    dodgeY += (pdy / pdist) * 1.6 * difficulty.dodge;
+                }
+            }
+        }
+
+        // AI khó và cực khó sẽ áp sát để mở giao tranh thể thuật.
+        const closeCombatAI = aiDifficulty === 'hard' || aiDifficulty === 'extreme';
+        let moveX = dodgeX;
+        let moveY = dodgeY;
+        const idealDist = closeCombatAI && dist < 280 ? 82 : (this.type === 'gojo' ? 280 : 240);
+        if (dist > idealDist + 50) {
+            moveX += Math.cos(this.aimAngle) * 0.85;
+            moveY += Math.sin(this.aimAngle) * 0.85;
+        } else if (dist < idealDist - 50) {
+            moveX -= Math.cos(this.aimAngle) * 0.85;
+            moveY -= Math.sin(this.aimAngle) * 0.85;
+        }
+        // Di chuyển ngang lắt léo
+        moveX += -Math.sin(this.aimAngle) * 0.7 * this.aiStrafeDir;
+        moveY += Math.cos(this.aimAngle) * 0.7 * this.aiStrafeDir;
+
+        const mLen = Math.hypot(moveX, moveY);
+        if (mLen > 0.01) {
+            const spd = this.charging ? this.speed * 0.3 : this.speed * 0.92 * difficulty.speed;
+            this.x += (moveX / mLen) * spd * dt;
+            this.y += (moveY / mLen) * spd * dt;
+        }
+
+        // Bộ trễ phản xạ AI chống spam chiêu liên tục
+        if (this.aiGlobalActionDelay > 0) {
+            this.aiGlobalActionDelay = Math.max(0, this.aiGlobalActionDelay - dt);
+        }
+
+        if (closeCombatAI && dist > 145 && dist < 330 && this.dashCooldown <= 0 && Math.random() < 0.01) {
+            this.useDash(false);
+            this.aiGlobalActionDelay = 0.25 * difficulty.reaction;
+            return;
+        }
+
+        if (this.domainCharge >= this.domainMaxCharge && !this.domainActive && this.domainCooldown <= 0 && Math.random() < 0.018) {
+            this.expandDomain(enemy);
+            return;
+        }
+
+        // Nếu đang vận chiêu thì AI không tung chiêu khác
+        if (this.charging || this.domainActive) return;
+
+        // Dự đoán nhẹ hướng di chuyển mục tiêu
+        const targetX = enemy.x + (Math.random() - 0.5) * difficulty.aim;
+        const targetY = enemy.y + (Math.random() - 0.5) * difficulty.aim;
+
+        if (closeCombatAI && dist <= 115 + enemy.radius && this.meleeCooldown <= 0) {
+            this.useMelee();
+            this.aiGlobalActionDelay = 0.45 * difficulty.reaction;
+            return;
+        }
+
+        if (this.type === 'gojo') {
+            // Xử lý nhịp canh bắn Hách sau khi vừa bắn Thương (đợi 0.45s - 0.6s để 2 cầu chạm nhau)
+            if (this.aiComboBlueTimer > 0) {
+                this.aiComboBlueTimer -= dt;
+                if (this.aiComboBlueTimer <= 0 && this.cd2 <= 0) {
+                    const activeBlue = projectiles.find(p => p.owner === this && p.kind === 'blue');
+                    const aimX = activeBlue ? activeBlue.x : this.aiComboTargetX;
+                    const aimY = activeBlue ? activeBlue.y : this.aiComboTargetY;
+                    this.useSkill2(aimX, aimY);
+                    this.aiGlobalActionDelay = (1.25 + Math.random() * 0.5) * difficulty.reaction;
+                }
+                return;
+            }
+
+            // Chưa hết độ trễ phản xạ thì chỉ di chuyển né đòn
+            if (this.aiGlobalActionDelay > 0) return;
+
+            // Chỉ dùng Hư Thức: Tử 200% khi ở khoảng cách an toàn (> 230px) và hết hồi chiêu
+            if (this.cd3 <= 0 && dist >= 230 && dist <= 560 && Math.random() < 0.45) {
+                this.useSkill3(targetX, targetY);
+                this.aiGlobalActionDelay = 1.6 * difficulty.reaction;
+            } else if (this.cd1 <= 0) {
+                // Bắn Thương trước và hẹn giờ 0.45s - 0.6s để bắn Hách hợp thể
+                this.useSkill1(targetX, targetY);
+                this.aiComboBlueTimer = 0.45 + Math.random() * 0.15;
+                this.aiComboTargetX = targetX;
+                this.aiComboTargetY = targetY;
+                this.aiGlobalActionDelay = 1.1 * difficulty.reaction;
+            } else if (this.cd2 <= 0 && dist < 340) {
+                // Dùng Hách đẩy lùi nếu đối thủ áp sát
+                this.useSkill2(targetX, targetY);
+                this.aiGlobalActionDelay = (1.2 + Math.random() * 0.5) * difficulty.reaction;
+            }
+        } else {
+            // Chưa hết độ trễ phản xạ thì chỉ di chuyển
+            if (this.aiGlobalActionDelay > 0) return;
+
+            // Sukuna AI: chọn chiêu chiến thuật theo khoảng cách & hồi chiêu
+            if (this.cd3 <= 0 && (enemy.charging || Math.random() < 0.35)) {
+                this.useSkill3(enemy.x, enemy.y);
+                this.aiGlobalActionDelay = (1.5 + Math.random() * 0.4) * difficulty.reaction;
+            } else if (this.cd2 <= 0 && (enemy.charging || (dist >= 180 && dist <= 460))) {
+                this.useSkill2(targetX, targetY);
+                this.aiGlobalActionDelay = (1.3 + Math.random() * 0.5) * difficulty.reaction;
+            } else if (this.cd1 <= 0) {
+                this.useSkill1(targetX, targetY);
+                this.aiGlobalActionDelay = (1.15 + Math.random() * 0.45) * difficulty.reaction;
+            }
+        }
+    }
+
+    expandDomain(enemy) {
+        if (this.hp <= 0 || this.domainActive || this.domainCooldown > 0 || this.domainCharge < this.domainMaxCharge || this.charging) return false;
+        if (enemy && enemy.domainActive) {
+            for (const fighter of [this, enemy]) {
+                fighter.domainActive = false;
+                fighter.domainTimer = 0;
+                fighter.domainDamageTimer = 0;
+                fighter.domainCharge = 0;
+                fighter.domainCooldown = 8;
+                fighter.domainStunTimer = 0;
+                fighter.domainSkillLockTimer = 0;
+            }
+            hazards = hazards.filter(h => h.kind !== 'domain_slash');
+            screenShake = 18;
+            showBanner("VA CHẠM LÃNH ĐỊA: CẢ HAI BỊ TRIỆT TIÊU!", '#f0abfc');
+            return true;
+        }
+        this.domainCharge = 0;
+        this.domainActive = true;
+        this.domainTimer = this.domainDuration;
+        this.domainDamageTimer = 0.35;
+        this.domainSlashIndex = 0;
+        this.vx = 0;
+        this.vy = 0;
+        if (this.type === 'gojo') {
+            // Sau khi mở lãnh địa, Gojo bị khóa Thương và Hư Thức Tử trong 20 giây;
+            // chỉ còn có thể sử dụng Hách (chuột phải).
+            this.domainSkillLockTimer = 20;
+            if (enemy && enemy.hp > 0) {
+                // Hiệu ứng chắc chắn trúng của Vô Lượng Không Xứ: khóa di chuyển
+                // và trừ ngay 50% lượng HP hiện tại, bỏ qua Vô Hạ Hạn.
+                const lostHp = enemy.hp * 0.5;
+                enemy.hp = Math.max(0, enemy.hp - lostHp);
+                this.addDomainCharge(lostHp);
+                enemy.domainStunTimer = Math.max(enemy.domainStunTimer, this.domainDuration);
+                spawnFloatingText(enemy.x, enemy.y - 48, `-${Math.ceil(lostHp)} HP • VÔ LƯỢNG KHÔNG XỨ`, '#c4b5fd', 19);
+                for (let i = 0; i < 32; i++) {
+                    const a = Math.random() * Math.PI * 2;
+                    spawnParticle(enemy.x, enemy.y, '#c4b5fd', 170, 0.8);
+                }
+                shockwaves.push({ x: enemy.x, y: enemy.y, r: 15, maxR: 190, color: '#c4b5fd', alpha: 1 });
+            }
+            spawnFloatingText(this.x, this.y - 70, 'THƯƠNG & HƯ THỨC TỬ BỊ KHÓA 20 GIÂY • CHỈ DÙNG HÁCH', '#fda4af', 13);
+        }
+        sound.playDomainExpansion(this.type);
+        screenShake = 22;
+        showBanner(this.type === 'gojo' ? "BÀNH TRƯỚNG LÃNH ĐỊA: VÔ LƯỢNG KHÔNG XỨ!" : "BÀNH TRƯỚNG LÃNH ĐỊA: PHỤC MA NGỰ TRÙ!", this.type === 'gojo' ? '#a5f3fc' : '#fb7185');
+        spawnFloatingText(this.x, this.y - 48, "BÀNH TRƯỚNG LÃNH ĐỊA!", this.type === 'gojo' ? '#a5f3fc' : '#fb7185', 17);
+        for (let i = 0; i < 55; i++) {
+            const a = Math.random() * Math.PI * 2;
+            const r = 35 + Math.random() * Math.max(width, height) * 0.42;
+            spawnParticle(this.x + Math.cos(a) * r, this.y + Math.sin(a) * r, this.type === 'gojo' ? '#67e8f9' : '#fb7185', 220, 0.9);
+        }
+        return true;
+    }
+
+    addDomainCharge(amount) {
+        if (!Number.isFinite(amount) || amount <= 0) return 0;
+        const gained = Math.min(amount, this.domainMaxCharge - this.domainCharge);
+        this.domainCharge += gained;
+        return gained;
+    }
+
+    // Đòn thể thuật tầm gần (F): cú đánh cận chiến theo hướng đang ngắm.
+    useMelee() {
+        if (this.hp <= 0 || this.domainActive || this.domainStunTimer > 0 || this.charging || this.meleeCooldown > 0) return;
+        this.meleeCooldown = 0.72;
+        this.meleeSwingTimer = 0.16;
+        this.meleeHitPending = true;
+        this.meleeAngle = this.aimAngle;
+    }
+
+    cancelMelee() {
+        this.meleeSwingTimer = 0;
+        this.meleeHitPending = false;
+    }
+
+    resolveMelee() {
+        const target = fighters.find(f => f !== this && f.hp > 0);
+        const color = this.type === 'gojo' ? '#38bdf8' : '#fb7185';
+        const dx = Math.cos(this.meleeAngle), dy = Math.sin(this.meleeAngle);
+        shockwaves.push({ x: this.x + dx * 50, y: this.y + dy * 10, r: 12, maxR: 110, color, alpha: 0.95 });
+        if (target) {
+            const tx = target.x - this.x, ty = target.y - this.y;
+            const dist = Math.hypot(tx, ty);
+            const facing = (tx * dx + ty * dy) / Math.max(1, dist);
+            if (dist <= 112 + target.radius && facing > -0.05) {
+                dealDamage(this, target, 10, this.x, this.y, 190);
+                for (let n = 0; n < 12; n++) spawnParticle(target.x, target.y, color, 150, 0.32);
+            }
+        }
+    }
+
+    useDash(escape = true) {
+        if (this.hp <= 0 || this.domainActive || this.domainStunTimer > 0 || this.dashCooldown > 0) return false;
+        this.cancelMelee();
+        this.charging = false;
+        this.chargeTimer = 0;
+        const target = fighters.find(f => f !== this && f.hp > 0);
+        let angle = this.aimAngle;
+        if (escape && this.isPlayer && target && Math.hypot(target.x - this.x, target.y - this.y) < 190) {
+            angle = Math.atan2(this.y - target.y, this.x - target.x);
+        }
+        const distance = 250;
+        this.x = Math.max(42, Math.min(width - 42, this.x + Math.cos(angle) * distance));
+        this.y = Math.max(112, Math.min(height - 117, this.y + Math.sin(angle) * distance));
+        this.vx = 0;
+        this.vy = 0;
+        this.dashCooldown = this.dashMaxCooldown;
+        this.dashVisualTimer = 0.24;
+        const color = this.type === 'gojo' ? '#38bdf8' : '#fb7185';
+        shockwaves.push({ x: this.x, y: this.y, r: 12, maxR: 90, color, alpha: 0.9 });
+        for (let i = 0; i < 16; i++) spawnParticle(this.x, this.y, color, 210, 0.4);
+        return true;
+    }
+
+    // Đòn chú lực tầm xa (G): bắn luồng năng lượng thẳng theo con trỏ.
+    useCursedShot(tx, ty) {
+        if (this.hp <= 0 || this.domainActive || this.domainStunTimer > 0 || this.cursedShotCooldown > 0) return;
+        this.cancelMelee();
+        this.cursedShotCooldown = 1.05;
+        const angle = Math.atan2(ty - this.y, tx - this.x);
+        this.aimAngle = angle;
+        const gojo = this.type === 'gojo';
+        const color = gojo ? '#38bdf8' : '#fb7185';
+        sound.playSlash();
+        projectiles.push({
+            kind: 'cursedShot', owner: this,
+            x: this.x + Math.cos(angle) * 34, y: this.y + Math.sin(angle) * 34,
+            vx: Math.cos(angle) * 880, vy: Math.sin(angle) * 880,
+            angle, radius: 15, damage: 30, life: 1.35, color
+        });
+        spawnFloatingText(this.x, this.y - 34, gojo ? 'CHÚ LỰC: LỤC QUANG' : 'CHÚ LỰC: HUYẾT HỒNG', color, 12);
+    }
+
+    // ========================================================================
+    // KỸ NĂNG 1 (CHUỘT TRÁI)
+    // ========================================================================
+    useSkill1(tx, ty) {
+        if (this.cd1 > 0 || this.charging || this.hp <= 0 || (this.type === 'gojo' && this.domainSkillLockTimer > 0)) return;
+        this.cancelMelee();
+        this.cd1 = this.maxCd1;
+        const angle = Math.atan2(ty - this.y, tx - this.x);
+        this.aimAngle = angle;
+
+        if (this.type === 'gojo') {
+            // GOJO CHIÊU 1: THUẬT THỨC THUẬN CHUYỂN - THƯƠNG (BLUE)
+            sound.playBlue();
+            projectiles.push({
+                kind: 'blue',
+                owner: this,
+                x: this.x + Math.cos(angle) * 36,
+                y: this.y + Math.sin(angle) * 36,
+                vx: Math.cos(angle) * 330,
+                vy: Math.sin(angle) * 330,
+                radius: 22,
+                pullRadius: 195,
+                damage: 24, // Sát thương mỗi giây khi hút
+                life: 3.6,
+                hitCooldown: 0
+            });
+            spawnFloatingText(this.x, this.y - 35, "Thuật Thức Thuận Chuyển: THƯƠNG", "#38bdf8", 13);
+        } else {
+            // Hai nhát chém lưỡi liềm nối tiếp tại điểm ngắm.
+            sound.playSlash();
+            hazards.push({
+                kind: 'double_slash',
+                owner: this,
+                x: tx,
+                y: ty,
+                angle,
+                radius: 150,
+                timer: 0.52,
+                maxTimer: 0.52,
+                slashInterval: 0.22,
+                damage: 20,
+                hitCount: 0
+            });
+        }
+    }
+
+    // ========================================================================
+    // KỸ NĂNG 2 (CHUỘT PHẢI)
+    // ========================================================================
+    useSkill2(tx, ty) {
+        if (this.cd2 > 0 || this.charging || this.hp <= 0) return;
+        this.cancelMelee();
+        this.cd2 = this.maxCd2;
+        const angle = Math.atan2(ty - this.y, tx - this.x);
+        this.aimAngle = angle;
+
+        if (this.type === 'gojo') {
+            // GOJO CHIÊU 2: THUẬT THỨC NGHỊCH CHUYỂN - HÁCH (RED)
+            sound.playRed();
+            projectiles.push({
+                kind: 'red',
+                owner: this,
+                x: this.x + Math.cos(angle) * 36,
+                y: this.y + Math.sin(angle) * 36,
+                vx: Math.cos(angle) * 1150,
+                vy: Math.sin(angle) * 1150,
+                radius: 17,
+                damage: 58,
+                knockback: 680,
+                life: 1.6
+            });
+            shockwaves.push({ x: this.x, y: this.y, r: 8, maxR: 45, color: '#f43f5e', alpha: 0.85 });
+            spawnFloatingText(this.x, this.y - 35, "Thuật Thức Nghịch Chuyển: HÁCH", "#fb7185", 13);
+        } else {
+            // SUKUNA CHIÊU 2: KHAI - CUNG LỬA (FUGA)
+            sound.playFugaShoot();
+            projectiles.push({
+                kind: 'fuga',
+                owner: this,
+                x: this.x + Math.cos(angle) * 38,
+                y: this.y + Math.sin(angle) * 38,
+                vx: Math.cos(angle) * 1250,
+                vy: Math.sin(angle) * 1250,
+                angle: angle,
+                homing: true,
+                radius: 31,
+                damage: 82,
+                life: 1.35
+            });
+            spawnFloatingText(this.x, this.y - 35, "■ KHAI: CUNG LỬA (FUGA)", "#fb923c", 14);
+        }
+    }
+
+    // ========================================================================
+    // KỸ NĂNG 3 - TUYỆT KỸ (PHÍM E)
+    // ========================================================================
+    useSkill3(tx, ty) {
+        if (this.cd3 > 0 || this.charging || this.hp <= 0 || (this.type === 'gojo' && this.domainSkillLockTimer > 0)) return;
+        this.cancelMelee();
+        this.cd3 = this.maxCd3;
+        this.aimAngle = Math.atan2(ty - this.y, tx - this.x);
+
+        if (this.type === 'gojo') {
+            // GOJO CHIÊU 3: VẬN HƯ THỨC: TỬ 200% (1.2 giây tụ lực)
+            this.charging = true;
+            this.chargeTimer = 0;
+            this.chargeTargetX = tx;
+            this.chargeTargetY = ty;
+            sound.playPurpleCharge();
+            showBanner("CỬU CƯƠNG • THIÊN QUANG • HƯ THỨC: TỬ 200%!", "#d8b4fe");
+            spawnFloatingText(this.x, this.y - 42, "ĐANG VẬN HƯ THỨC: TỬ 200%...", "#e879f9", 15);
+        } else {
+            // SUKUNA CHIÊU 3: TRIỆU HỒI THIÊN THẠCH KHỔNG LỒ
+            const targetX = Math.max(80, Math.min(width - 80, tx));
+            const targetY = Math.max(110, Math.min(height - 110, ty));
+            hazards.push({
+                kind: 'meteor_warning',
+                owner: this,
+                x: targetX,
+                y: targetY,
+                radius: 260,
+                timer: 1.15,
+                maxTimer: 1.15,
+                damage: 125
+            });
+            showBanner("THIÊN THẠCH GIÁNG THẾ!", "#fb923c");
+            spawnFloatingText(this.x, this.y - 40, "TRIỆU HỒI THIÊN THẠCH!", "#f97316", 15);
+        }
+    }
+
+    // Phóng Hư Thức: Tử 200% sau khi vận xong 1.2s
+    fireHollowPurple200() {
+        sound.playPurpleRelease();
+        screenShake = 26;
+        const angle = this.aimAngle;
+        projectiles.push({
+            kind: 'purple200',
+            owner: this,
+            x: this.x + Math.cos(angle) * 55,
+            y: this.y + Math.sin(angle) * 55,
+            vx: Math.cos(angle) * 640,
+            vy: Math.sin(angle) * 640,
+            radius: 95,
+            damage: 145,
+            knockback: 850,
+            life: 2.2,
+            hitTargets: new Set()
+        });
+        shockwaves.push({ x: this.x, y: this.y, r: 20, maxR: 160, color: '#c084fc', alpha: 1 });
+    }
+
+    // Nhận sát thương (Kiểm tra nội tại Vô Hạ Hạn của Gojo)
+    takeDamage(amount, sourceX, sourceY, knockback = 0, ignoreInfinity = false) {
+        if (this.hp <= 0) return false;
+
+        // Nội tại Vô Hạ Hạn của Gojo chặn hoàn toàn 1 đòn!
+        if (this.type === 'gojo' && this.infinityReady && !ignoreInfinity) {
+            this.infinityReady = false;
+            this.infinityCooldown = this.infinityMaxCd;
+            sound.playInfinityBlock();
+            screenShake = 6;
+            spawnFloatingText(this.x, this.y - 42, "VÔ HẠ HẠN! (MIỄN SÁT THƯƠNG)", "#38bdf8", 16);
+            shockwaves.push({ x: this.x, y: this.y, r: 18, maxR: 85, color: '#38bdf8', alpha: 1 });
+            for (let i = 0; i < 18; i++) {
+                spawnParticle(this.x, this.y, '#7dd3fc', 160, 0.5);
+            }
+            return false; // Đòn đánh bị chặn hoàn toàn
+        }
+
+        if (this.domainActive) amount *= 0.5;
+        this.hp = Math.max(0, this.hp - amount);
+        screenShake = Math.min(28, screenShake + amount * 0.14);
+
+        // Hiệu ứng đẩy lùi
+        if (knockback > 0) {
+            const ang = Math.atan2(this.y - sourceY, this.x - sourceX);
+            this.vx += Math.cos(ang) * knockback;
+            this.vy += Math.sin(ang) * knockback;
+        }
+
+        // Hiển thị số sát thương
+        spawnFloatingText(
+            this.x + (Math.random() - 0.5) * 20,
+            this.y - 28,
+            `-${Math.round(amount)}`,
+            this.type === 'gojo' ? '#fda4af' : '#7dd3fc',
+            amount >= 80 ? 22 : 16
+        );
+
+        // Hạt máu / tia lửa trúng đòn
+        for (let i = 0; i < 12; i++) {
+            spawnParticle(this.x, this.y, '#f43f5e', 180, 0.45);
+        }
+
+        if (this.hp <= 0) {
+            endGame(this);
+        }
+        return true;
+    }
+
+    draw(ctx) {
+        if (this.hp <= 0) return;
+
+        ctx.save();
+        ctx.translate(this.x, this.y);
+
+        // 1. Vòng hào quang nội tại Vô Hạ Hạn của Gojo
+        if (this.type === 'gojo' && this.infinityReady) {
+            const pulse = 34 + Math.sin(performance.now() * 0.008) * 3;
+            const grad = ctx.createRadialGradient(0, 0, 18, 0, 0, pulse);
+            grad.addColorStop(0, 'rgba(56, 189, 248, 0.05)');
+            grad.addColorStop(0.7, 'rgba(56, 189, 248, 0.25)');
+            grad.addColorStop(1, 'rgba(125, 211, 252, 0.75)');
+            ctx.beginPath();
+            ctx.arc(0, 0, pulse, 0, Math.PI * 2);
+            ctx.fillStyle = grad;
+            ctx.fill();
+            ctx.lineWidth = 2;
+            ctx.strokeStyle = 'rgba(125, 211, 252, 0.85)';
+            ctx.stroke();
+        }
+
+        // 2. Hào quang chú lực xung quanh chân nhân vật
+        const auraColor = this.type === 'gojo' ? 'rgba(56, 189, 248, 0.22)' : 'rgba(225, 29, 72, 0.25)';
+        ctx.beginPath();
+        ctx.arc(0, 0, 30, 0, Math.PI * 2);
+        ctx.fillStyle = auraColor;
+        ctx.fill();
+        if (this.dashVisualTimer > 0) {
+            ctx.globalAlpha = this.dashVisualTimer / 0.24;
+            ctx.strokeStyle = this.type === 'gojo' ? '#38bdf8' : '#fb7185';
+            ctx.lineWidth = 5;
+            ctx.beginPath();
+            ctx.ellipse(-Math.cos(this.aimAngle) * 28, -Math.sin(this.aimAngle) * 28, 38, 19, this.aimAngle, 0, Math.PI * 2);
+            ctx.stroke();
+            ctx.globalAlpha = 1;
+        }
+
+        // 3. Nếu Gojo đang vận Hư Thức: Tử 200%, vẽ quả cầu tụ năng lượng khổng lồ trước mặt
+        if (this.charging && this.type === 'gojo') {
+            const ratio = Math.min(1, this.chargeTimer / this.chargeMax);
+            const orbX = Math.cos(this.aimAngle) * 44;
+            const orbY = Math.sin(this.aimAngle) * 44;
+
+            // Cầu Xanh & Đỏ xoay quanh nhau hợp nhất thành Tím
+            const spin = this.chargeTimer * 14;
+            const sep = (1 - ratio) * 26;
+            ctx.beginPath();
+            ctx.arc(orbX + Math.cos(spin) * sep, orbY + Math.sin(spin) * sep, 12 + ratio * 12, 0, Math.PI * 2);
+            ctx.fillStyle = '#38bdf8';
+            ctx.fill();
+
+            ctx.beginPath();
+            ctx.arc(orbX - Math.cos(spin) * sep, orbY - Math.sin(spin) * sep, 12 + ratio * 12, 0, Math.PI * 2);
+            ctx.fillStyle = '#f43f5e';
+            ctx.fill();
+
+            // Lõi tím 200%
+            ctx.beginPath();
+            ctx.arc(orbX, orbY, ratio * 38, 0, Math.PI * 2);
+            ctx.fillStyle = 'rgba(192, 132, 252, 0.9)';
+            ctx.shadowColor = '#c084fc';
+            ctx.shadowBlur = 25;
+            ctx.fill();
+            ctx.shadowBlur = 0;
+        }
+
+        // Xoay thân nhân vật theo hướng ngắm
+        ctx.rotate(this.aimAngle);
+
+        if (this.meleeSwingTimer > 0) {
+            const color = this.type === 'gojo' ? '#38bdf8' : '#fb7185';
+            ctx.globalAlpha = Math.min(1, this.meleeSwingTimer / 0.12);
+            ctx.shadowColor = color;
+            ctx.shadowBlur = 18;
+            ctx.fillStyle = color;
+            ctx.beginPath();
+            ctx.moveTo(12, -14);
+            ctx.quadraticCurveTo(70, -68, 96, 0);
+            ctx.quadraticCurveTo(68, 54, 12, 14);
+            ctx.quadraticCurveTo(49, 0, 12, -14);
+            ctx.closePath();
+            ctx.fill();
+            ctx.shadowBlur = 0;
+            ctx.globalAlpha = 1;
+        }
+
+        if (this.type === 'gojo') {
+            // --- VẼ GOJO SATORU ---
+            // Áo chú thuật cao cổ màu xanh đen
+            ctx.beginPath();
+            ctx.arc(0, 0, this.radius, 0, Math.PI * 2);
+            ctx.fillStyle = '#0f172a';
+            ctx.fill();
+            ctx.lineWidth = 2.5;
+            ctx.strokeStyle = '#38bdf8';
+            ctx.stroke();
+
+            // Mái tóc trắng bồng bềnh đặc trưng
+            ctx.beginPath();
+            ctx.arc(-3, 0, 19, 0, Math.PI * 2);
+            ctx.fillStyle = '#f8fafc';
+            ctx.fill();
+
+            // Các lọn tóc nhọn phía trước & hai bên
+            ctx.fillStyle = '#ffffff';
+            for (let i = -3; i <= 3; i++) {
+                const a = i * 0.42;
+                ctx.beginPath();
+                ctx.moveTo(Math.cos(a) * 14, Math.sin(a) * 14);
+                ctx.lineTo(Math.cos(a) * 24, Math.sin(a) * 24);
+                ctx.lineTo(Math.cos(a + 0.22) * 15, Math.sin(a + 0.22) * 15);
+                ctx.fill();
+            }
+
+            // Bịt mắt đen & ánh sáng Lục Nhãn (Six Eyes) xuyên qua
+            ctx.fillStyle = '#020617';
+            ctx.fillRect(6, -13, 8, 26);
+            // Đôi mắt Lục Nhãn phát sáng xanh lam rực rỡ
+            ctx.fillStyle = '#38bdf8';
+            ctx.shadowColor = '#38bdf8';
+            ctx.shadowBlur = 10;
+            ctx.beginPath();
+            ctx.arc(11, -5, 2.5, 0, Math.PI * 2);
+            ctx.arc(11, 5, 2.5, 0, Math.PI * 2);
+            ctx.fill();
+            ctx.shadowBlur = 0;
+        } else {
+            // --- VẼ RYOMEN SUKUNA ---
+            // Haori trắng viền đen & hình xăm nguyền ấn
+            ctx.beginPath();
+            ctx.arc(0, 0, this.radius, 0, Math.PI * 2);
+            ctx.fillStyle = '#f1f5f9';
+            ctx.fill();
+            ctx.lineWidth = 3;
+            ctx.strokeStyle = '#e11d48';
+            ctx.stroke();
+
+            // Vạt áo đen đặc trưng
+            ctx.beginPath();
+            ctx.arc(0, 0, 21, -0.8, 0.8);
+            ctx.lineWidth = 5;
+            ctx.strokeStyle = '#09090b';
+            ctx.stroke();
+
+            // Tóc hồng vuốt ngược gai góc
+            ctx.beginPath();
+            ctx.arc(-2, 0, 18, 0, Math.PI * 2);
+            ctx.fillStyle = '#fb7185';
+            ctx.fill();
+
+            // Gai tóc vuốt ngược ra sau
+            ctx.fillStyle = '#f43f5e';
+            for (let i = -2; i <= 2; i++) {
+                const a = Math.PI + i * 0.45;
+                ctx.beginPath();
+                ctx.moveTo(Math.cos(a) * 13, Math.sin(a) * 13);
+                ctx.lineTo(Math.cos(a) * 25, Math.sin(a) * 25);
+                ctx.lineTo(Math.cos(a + 0.25) * 14, Math.sin(a + 0.25) * 14);
+                ctx.fill();
+            }
+
+            // Đôi mắt đỏ tà ác & dấu ấn đen trên trán
+            ctx.fillStyle = '#ef4444';
+            ctx.shadowColor = '#ef4444';
+            ctx.shadowBlur = 8;
+            ctx.beginPath();
+            ctx.arc(11, -5, 2.5, 0, Math.PI * 2);
+            ctx.arc(11, 5, 2.5, 0, Math.PI * 2);
+            ctx.fill();
+            ctx.shadowBlur = 0;
+
+            // Vệt nguyền ấn đen trên mặt
+            ctx.strokeStyle = '#09090b';
+            ctx.lineWidth = 2;
+            ctx.beginPath();
+            ctx.moveTo(13, -10); ctx.lineTo(15, -6);
+            ctx.moveTo(13, 10); ctx.lineTo(15, 6);
+            ctx.stroke();
+        }
+
+        ctx.restore();
+
+        // Thanh máu nhỏ ngay trên đầu nhân vật để dễ quan sát khi giao tranh
+        const barW = 46;
+        const barH = 5;
+        const hpRatio = Math.max(0, this.hp / this.maxHp);
+        ctx.fillStyle = 'rgba(0, 0, 0, 0.75)';
+        ctx.fillRect(this.x - barW / 2, this.y - 38, barW, barH);
+        ctx.fillStyle = this.type === 'gojo' ? '#38bdf8' : '#f43f5e';
+        ctx.fillRect(this.x - barW / 2, this.y - 38, barW * hpRatio, barH);
+    }
+}
+
+/**
+ * ============================================================================
+ * 4. CẬP NHẬT ĐẠN ĐẠO, TƯƠNG TÁC THƯƠNG + HÁCH, THIÊN THẠCH & HIỆU ỨNG
+ * ============================================================================
+ */
+function updateProjectilesAndHazards(dt) {
+    // 1. Kiểm tra va chạm đặc biệt giữa THƯƠNG (Blue) và HÁCH (Red) của Gojo!
+    for (let i = projectiles.length - 1; i >= 0; i--) {
+        const p1 = projectiles[i];
+        if (p1.kind !== 'blue') continue;
+
+        for (let j = projectiles.length - 1; j >= 0; j--) {
+            if (i === j) continue;
+            const p2 = projectiles[j];
+            if (p2.kind === 'red' && p1.owner === p2.owner) {
+                const dist = Math.hypot(p1.x - p2.x, p1.y - p2.y);
+                if (dist <= p1.radius + p2.radius + 14) {
+                    // HỢP NHẤT THƯƠNG + HÁCH -> VỤ NỔ HƯ THỨC: TỬ CỰC ĐẠI!
+                    const midX = (p1.x + p2.x) / 2;
+                    const midY = (p1.y + p2.y) / 2;
+                    triggerHollowPurpleFusion(p1.owner, midX, midY);
+                    p1.life = 0;
+                    p2.life = 0;
+                    break;
+                }
+            }
+        }
+    }
+
+    // 2. Cập nhật từng đạn
+    for (let i = projectiles.length - 1; i >= 0; i--) {
+        const p = projectiles[i];
+        p.life -= dt;
+        if (p.life <= 0) {
+            if (p.kind === 'fuga') triggerFugaExplosion(p.owner, p.x, p.y);
+            projectiles.splice(i, 1);
+            continue;
+        }
+
+        // Hiệu ứng riêng của quả cầu THƯƠNG (Blue): giảm tốc dần và hút mọi thứ lại gần
+        if (p.kind === 'blue') {
+            if (p.owner.isPlayer && keys.blueHold) {
+                const dx = mouse.x - p.x, dy = mouse.y - p.y;
+                const d = Math.hypot(dx, dy);
+                if (d > 4) {
+                    const step = Math.min(d, 390 * dt);
+                    p.x += dx / d * step;
+                    p.y += dy / d * step;
+                }
+                p.vx = 0; p.vy = 0;
+            }
+            p.vx *= Math.pow(0.28, dt);
+            p.vy *= Math.pow(0.28, dt);
+            p.hitCooldown = Math.max(0, p.hitCooldown - dt);
+
+            // Hạt xoáy hút vào tâm Thương
+            if (Math.random() < 0.7) {
+                const a = Math.random() * Math.PI * 2;
+                const d = 40 + Math.random() * 90;
+                particles.push({
+                    x: p.x + Math.cos(a) * d,
+                    y: p.y + Math.sin(a) * d,
+                    vx: -Math.cos(a) * 190,
+                    vy: -Math.sin(a) * 190,
+                    size: 3,
+                    color: '#38bdf8',
+                    life: 0.35,
+                    maxLife: 0.35
+                });
+            }
+
+            // Hút đối thủ và đạn Hách lại gần tâm Thương
+            for (const f of fighters) {
+                if (f !== p.owner && f.hp > 0) {
+                    const dx = p.x - f.x;
+                    const dy = p.y - f.y;
+                    const dist = Math.hypot(dx, dy);
+                    if (dist < p.pullRadius && dist > 5) {
+                        const pullForce = 310 * (1 - dist / p.pullRadius);
+                        f.x += (dx / dist) * pullForce * dt;
+                        f.y += (dy / dist) * pullForce * dt;
+                    }
+                    // Gây sát thương liên tục nếu chạm vào tâm Thương
+                    if (dist < p.radius + f.radius && p.hitCooldown <= 0) {
+                        p.hitCooldown = 0.32;
+                        dealDamage(p.owner, f, p.damage * 0.35, p.x, p.y, 0);
+                    }
+                }
+            }
+
+            // Tự động hút quả cầu Hách (Red) bay gần để dễ tạo combo Thương + Hách
+            for (const other of projectiles) {
+                if (other.kind === 'red' && other.owner === p.owner) {
+                    const dx = p.x - other.x;
+                    const dy = p.y - other.y;
+                    const dist = Math.hypot(dx, dy);
+                    if (dist < 220 && dist > 1) {
+                        other.vx += (dx / dist) * 950 * dt;
+                        other.vy += (dy / dist) * 950 * dt;
+                    }
+                }
+            }
+        }
+
+        if (p.kind === 'fuga') {
+            const target = fighters.find(f => f !== p.owner && f.hp > 0);
+            if (target) {
+                const desired = Math.atan2(target.y - p.y, target.x - p.x);
+                const delta = Math.atan2(Math.sin(desired - p.angle), Math.cos(desired - p.angle));
+                p.angle += Math.max(-5 * dt, Math.min(5 * dt, delta));
+                p.vx = Math.cos(p.angle) * 1250;
+                p.vy = Math.sin(p.angle) * 1250;
+            }
+        }
+        if (p.kind === 'purple200') {
+            const target = fighters.find(f => f !== p.owner && f.hp > 0);
+            if (target && Math.hypot(target.x - p.x, target.y - p.y) < 130) {
+                triggerHollowPurpleFusion(p.owner, p.x, p.y);
+                projectiles.splice(i, 1);
+                continue;
+            }
+        }
+
+        // Di chuyển đạn
+        p.x += p.vx * dt;
+        p.y += p.vy * dt;
+
+        // Vệt hạt đuôi đạn
+        if (p.kind === 'red') {
+            spawnParticle(p.x, p.y, '#f43f5e', 60, 0.25);
+        } else if (p.kind === 'cursedShot') {
+            spawnParticle(p.x, p.y, p.color || '#fb7185', 105, 0.25);
+        } else if (p.kind === 'fuga') {
+            spawnParticle(p.x, p.y, '#fb923c', 90, 0.3);
+            spawnParticle(p.x, p.y, '#fef08a', 50, 0.2);
+        } else if (p.kind === 'purple200') {
+            for (let k = 0; k < 3; k++) {
+                spawnParticle(
+                    p.x + (Math.random() - 0.5) * 60,
+                    p.y + (Math.random() - 0.5) * 60,
+                    Math.random() < 0.5 ? '#c084fc' : '#f43f5e',
+                    140,
+                    0.45
+                );
+            }
+        }
+
+        // Kiểm tra va chạm với đối thủ
+        for (const f of fighters) {
+            if (f === p.owner || f.hp <= 0 || p.kind === 'blue') continue;
+
+            const dist = Math.hypot(f.x - p.x, f.y - p.y);
+            if (dist < f.radius + p.radius) {
+                if (p.kind === 'red') {
+                    dealDamage(p.owner, f, p.damage, p.x, p.y, p.knockback);
+                    shockwaves.push({ x: p.x, y: p.y, r: 10, maxR: 75, color: '#f43f5e', alpha: 0.9 });
+                    projectiles.splice(i, 1);
+                    break;
+                } else if (p.kind === 'slash' || p.kind === 'cursedShot') {
+                    if (!p.hitTargets || !p.hitTargets.has(f)) {
+                        if (p.hitTargets) p.hitTargets.add(f);
+                        dealDamage(p.owner, f, p.damage, p.x, p.y, p.kind === 'slash' ? 210 : 150);
+                        if (p.kind === 'cursedShot') {
+                            shockwaves.push({ x: p.x, y: p.y, r: 6, maxR: 48, color: p.color, alpha: 0.85 });
+                            projectiles.splice(i, 1);
+                            break;
+                        }
+                    }
+                } else if (p.kind === 'fuga') {
+                    triggerFugaExplosion(p.owner, p.x, p.y);
+                    projectiles.splice(i, 1);
+                    break;
+                } else if (p.kind === 'purple200') {
+                    if (!p.hitTargets.has(f)) {
+                        p.hitTargets.add(f);
+                        // Hư Thức: Tử 200% xuyên phá cả Vô Hạ Hạn hoặc gây sát thương cực đại!
+                        dealDamage(p.owner, f, p.damage, p.x, p.y, p.knockback, false);
+                        shockwaves.push({ x: p.x, y: p.y, r: 30, maxR: 180, color: '#c084fc', alpha: 1 });
+                    }
+                }
+            }
+        }
+    }
+
+    // 3. Cập nhật Hazards (Thiên thạch cảnh báo & Vùng nổ diện rộng)
+    for (let i = hazards.length - 1; i >= 0; i--) {
+        const h = hazards[i];
+        h.timer -= dt;
+
+        if (h.kind === 'meteor_warning') {
+            // Hạt lửa rơi từ trời xuống vòng cảnh báo
+            if (Math.random() < 0.6) {
+                particles.push({
+                    x: h.x + (Math.random() - 0.5) * h.radius,
+                    y: h.y - 250,
+                    vx: 0,
+                    vy: 550,
+                    size: 4,
+                    color: '#f97316',
+                    life: 0.45,
+                    maxLife: 0.45
+                });
+            }
+            if (h.timer <= 0) {
+                // Thiên thạch chạm đất!
+                sound.playMeteorImpact();
+                screenShake = 30;
+                shockwaves.push({ x: h.x, y: h.y, r: 20, maxR: h.radius * 1.4, color: '#f97316', alpha: 1 });
+                for (let k = 0; k < 45; k++) {
+                    spawnParticle(h.x, h.y, k % 2 === 0 ? '#f97316' : '#ef4444', 340, 0.75);
+                }
+                for (const f of fighters) {
+                    if (f !== h.owner && f.hp > 0) {
+                        const dist = Math.hypot(f.x - h.x, f.y - h.y);
+                        if (dist <= h.radius + f.radius) {
+                            dealDamage(h.owner, f, h.damage * Math.max(0.15, 1 - dist / (h.radius + f.radius)), h.x, h.y, 620);
+                        }
+                    }
+                }
+                hazards.splice(i, 1);
+            }
+        } else if (h.kind === 'domain_slash') {
+            if (h.timer <= 0) {
+                if (!h.hit) {
+                    h.hit = true;
+                    for (const f of fighters) {
+                        if (f !== h.owner && f.hp > 0 && Math.hypot(f.x - h.x, f.y - h.y) <= h.radius + f.radius) {
+                            dealDamage(h.owner, f, 15, h.x, h.y, 100);
+                            for (let n = 0; n < 8; n++) spawnParticle(f.x, f.y, '#fb7185', 130, 0.35);
+                        }
+                    }
+                    shockwaves.push({ x: h.x, y: h.y, r: 12, maxR: 72, color: '#fb7185', alpha: 0.95 });
+                }
+                hazards.splice(i, 1);
+            }
+        } else if (h.kind === 'double_slash') {
+            const elapsed = h.maxTimer - h.timer;
+            while (h.hitCount < 2 && elapsed >= h.hitCount * h.slashInterval) {
+                for (const f of fighters) {
+                    if (f !== h.owner && f.hp > 0 && Math.hypot(f.x - h.x, f.y - h.y) <= h.radius + f.radius) {
+                        dealDamage(h.owner, f, h.damage, h.x, h.y, 120);
+                    }
+                }
+                h.hitCount++;
+            }
+            if (h.timer <= 0) hazards.splice(i, 1);
+        } else if (h.kind === 'explosion_zone') {
+            if (h.timer <= 0) {
+                hazards.splice(i, 1);
+            }
+        }
+    }
+}
+
+function dealDamage(attacker, target, amount, sourceX, sourceY, knockback = 0, ignoreInfinity = false) {
+    const before = target.hp;
+    target.takeDamage(amount, sourceX, sourceY, knockback, ignoreInfinity);
+    const dealt = Math.max(0, before - target.hp);
+    if (dealt > 0 && attacker && attacker !== target) {
+        attacker.addDomainCharge(dealt);
+    }
+    return dealt;
+}
+
+// Vụ nổ Hư Thức: Tử khi Thương + Hách va chạm nhau trên sân
+function triggerHollowPurpleFusion(owner, x, y) {
+    sound.playPurpleRelease();
+    screenShake = 34;
+    showBanner("THƯƠNG + HÁCH HỢP NHẤT: HƯ THỨC TỬ!", "#e879f9");
+
+    const blastRadius = 210;
+    shockwaves.push({ x, y, r: 15, maxR: blastRadius * 1.25, color: '#c084fc', alpha: 1 });
+    shockwaves.push({ x, y, r: 10, maxR: blastRadius * 0.85, color: '#ffffff', alpha: 0.9 });
+
+    hazards.push({
+        kind: 'explosion_zone',
+        x, y,
+        radius: blastRadius,
+        color: 'rgba(168, 85, 247, 0.45)',
+        timer: 0.55,
+        maxTimer: 0.55
+    });
+
+    for (let i = 0; i < 65; i++) {
+        const colors = ['#c084fc', '#38bdf8', '#f43f5e', '#ffffff'];
+        spawnParticle(x, y, colors[i % colors.length], 420, 0.85);
+    }
+
+    for (const f of fighters) {
+        if (f !== owner && f.hp > 0) {
+            const dist = Math.hypot(f.x - x, f.y - y);
+            if (dist <= blastRadius + f.radius) {
+                dealDamage(owner, f, 135, x, y, 780);
+            }
+        }
+    }
+}
+
+// Vụ nổ cột lửa Khai: Cung Lửa (Fuga) của Sukuna
+function triggerFugaExplosion(owner, x, y) {
+    sound.playMeteorImpact();
+    screenShake = 18;
+    const blastRadius = 165;
+
+    shockwaves.push({ x, y, r: 15, maxR: blastRadius * 1.2, color: '#fb923c', alpha: 1 });
+    hazards.push({
+        kind: 'explosion_zone',
+        x, y,
+        radius: blastRadius,
+        color: 'rgba(249, 115, 22, 0.45)',
+        timer: 0.45,
+        maxTimer: 0.45
+    });
+
+    for (let i = 0; i < 40; i++) {
+        spawnParticle(x, y, i % 2 === 0 ? '#fb923c' : '#fef08a', 290, 0.65);
+    }
+
+    for (const f of fighters) {
+        if (f !== owner && f.hp > 0) {
+            const dist = Math.hypot(f.x - x, f.y - y);
+            if (dist <= blastRadius + f.radius) {
+                dealDamage(owner, f, 78, x, y, 480);
+            }
+        }
+    }
+}
+
+/**
+ * ============================================================================
+ * 5. HỆ THỐNG HẠT (PARTICLES), SÓNG XUNG KÍCH & CHỮ NỔI
+ * ============================================================================
+ */
+function spawnParticle(x, y, color, maxSpeed, life) {
+    const angle = Math.random() * Math.PI * 2;
+    const spd = Math.random() * maxSpeed;
+    particles.push({
+        x, y,
+        vx: Math.cos(angle) * spd,
+        vy: Math.sin(angle) * spd,
+        size: 2.5 + Math.random() * 4,
+        color,
+        life,
+        maxLife: life
+    });
+}
+
+function spawnFloatingText(x, y, text, color, size = 14) {
+    floatingTexts.push({
+        x, y,
+        text,
+        color,
+        size,
+        life: 1.05,
+        maxLife: 1.05
+    });
+}
+
+function showBanner(text, color = '#d8b4fe') {
+    const banner = document.getElementById('centerBanner');
+    const bannerText = document.getElementById('bannerText');
+    bannerText.textContent = text;
+    bannerText.style.color = color;
+    banner.classList.remove('opacity-0', 'scale-95');
+    banner.classList.add('opacity-100', 'scale-100');
+    bannerTimer = 1.8;
+}
+
+function updateEffects(dt) {
+    if (screenShake > 0) {
+        screenShake = Math.max(0, screenShake - dt * 55);
+    }
+
+    if (bannerTimer > 0) {
+        bannerTimer -= dt;
+        if (bannerTimer <= 0) {
+            const banner = document.getElementById('centerBanner');
+            banner.classList.remove('opacity-100', 'scale-100');
+            banner.classList.add('opacity-0', 'scale-95');
+        }
+    }
+
+    for (let i = particles.length - 1; i >= 0; i--) {
+        const pt = particles[i];
+        pt.life -= dt;
+        if (pt.life <= 0) {
+            particles.splice(i, 1);
+            continue;
+        }
+        pt.x += pt.vx * dt;
+        pt.y += pt.vy * dt;
+    }
+
+    for (let i = shockwaves.length - 1; i >= 0; i--) {
+        const sw = shockwaves[i];
+        sw.r += (sw.maxR - sw.r) * 10 * dt;
+        sw.alpha -= dt * 2.1;
+        if (sw.alpha <= 0) shockwaves.splice(i, 1);
+    }
+
+    for (let i = floatingTexts.length - 1; i >= 0; i--) {
+        const ft = floatingTexts[i];
+        ft.life -= dt;
+        ft.y -= 32 * dt;
+        if (ft.life <= 0) floatingTexts.splice(i, 1);
+    }
+}
+
+/**
+ * ============================================================================
+ * 6. VẼ ĐẤU TRƯỜNG SHIBUYA ĐÊM TỐI & TẤT CẢ HIỆU ỨNG
+ * ============================================================================
+ */
+function drawArena() {
+    // Nền đêm tối Shibuya
+    const bgGrad = ctx.createRadialGradient(width / 2, height / 2, 80, width / 2, height / 2, Math.max(width, height) * 0.75);
+    bgGrad.addColorStop(0, '#0f1322');
+    bgGrad.addColorStop(0.6, '#080a12');
+    bgGrad.addColorStop(1, '#030408');
+    ctx.fillStyle = bgGrad;
+    ctx.fillRect(0, 0, width, height);
+
+    // Lưới gạch lát đường Shibuya & ranh giới đấu trường
+    ctx.strokeStyle = 'rgba(148, 163, 184, 0.06)';
+    ctx.lineWidth = 1;
+    const gridSize = 64;
+    for (let x = 0; x < width; x += gridSize) {
+        ctx.beginPath();
+        ctx.moveTo(x, 0);
+        ctx.lineTo(x, height);
+        ctx.stroke();
+    }
+    for (let y = 0; y < height; y += gridSize) {
+        ctx.beginPath();
+        ctx.moveTo(0, y);
+        ctx.lineTo(width, y);
+        ctx.stroke();
+    }
+
+    // Vòng kết giới (Veil / Màn chắn Shibuya) ở trung tâm
+    ctx.beginPath();
+    ctx.arc(width / 2, height / 2, Math.min(width, height) * 0.34, 0, Math.PI * 2);
+    ctx.strokeStyle = 'rgba(139, 92, 246, 0.12)';
+    ctx.lineWidth = 2;
+    ctx.stroke();
+}
+
+function drawDomainEffects() {
+    const active = fighters.find(f => f.domainActive);
+    if (!active) return;
+    const t = performance.now() * 0.001;
+    ctx.save();
+    if (active.type === 'gojo') {
+        ctx.fillStyle = 'rgba(0,0,0,0.90)';
+        ctx.fillRect(0, 0, width, height);
+        ctx.strokeStyle = '#ffffff'; ctx.lineWidth = 3;
+        const r = Math.min(width, height) * 0.36;
+        ctx.shadowColor = '#ffffff'; ctx.shadowBlur = 18;
+        ctx.beginPath(); ctx.arc(width/2, height/2, r + Math.sin(t*2)*5, 0, Math.PI*2); ctx.stroke();
+        ctx.lineWidth = 1;
+        ctx.beginPath(); ctx.arc(width/2, height/2, r*0.9, 0, Math.PI*2); ctx.stroke();
+    } else {
+        ctx.fillStyle = 'rgba(45, 0, 8, 0.72)';
+        ctx.fillRect(0, 0, width, height);
+        const x = width/2, y = height*0.42;
+        // Cổng đền kiểu torii đỏ, mái cong và các trụ.
+        ctx.shadowColor = '#ef1740'; ctx.shadowBlur = 18;
+        ctx.fillStyle = '#a51126';
+        ctx.fillRect(x-125,y-50,23,175); ctx.fillRect(x+102,y-50,23,175);
+        ctx.fillRect(x-145,y-27,290,16);
+        ctx.fillStyle = '#e32b42';
+        ctx.beginPath(); ctx.moveTo(x-175,y-75);
+        ctx.quadraticCurveTo(x,y-44,x+175,y-75);
+        ctx.lineTo(x+155,y-50); ctx.quadraticCurveTo(x,y-28,x-155,y-50);
+        ctx.closePath(); ctx.fill();
+        ctx.shadowBlur = 0;
+        const enemy = fighters.find(f => f !== active && f.hp > 0);
+        if (enemy) {
+            for (let i=0;i<4;i++) {
+                const a = t*5+i*1.7;
+                ctx.save(); ctx.translate(enemy.x,enemy.y); ctx.rotate(a);
+                ctx.strokeStyle = 'rgba(255,100,135,0.85)'; ctx.lineWidth = 5;
+                ctx.beginPath(); ctx.moveTo(-65,0); ctx.quadraticCurveTo(0,-20,65,0); ctx.stroke();
+                ctx.restore();
+            }
+        }
+    }
+    ctx.restore();
+}
+
+function drawProjectilesAndHazards() {
+    // 1. Vẽ Hazards (Cảnh báo thiên thạch & Vùng nổ)
+    for (const h of hazards) {
+        if (h.kind === 'domain_slash') {
+            ctx.save();
+            ctx.translate(h.x, h.y);
+            ctx.rotate(h.angle);
+            ctx.globalAlpha = Math.max(0, h.timer / h.maxTimer);
+            ctx.shadowColor = '#fb7185';
+            ctx.shadowBlur = 20;
+            ctx.fillStyle = '#09090b';
+            ctx.beginPath();
+            ctx.moveTo(-h.radius, 0);
+            ctx.quadraticCurveTo(-h.radius * 0.1, -h.radius * 0.4, h.radius, 0);
+            ctx.quadraticCurveTo(h.radius * 0.12, -h.radius * 0.27, -h.radius, 0);
+            ctx.closePath();
+            ctx.fill();
+            ctx.fillStyle = '#fff1f2';
+            ctx.beginPath();
+            ctx.moveTo(-h.radius * 0.87, 0);
+            ctx.quadraticCurveTo(-h.radius * 0.08, -h.radius * 0.37, h.radius * 0.87, 0);
+            ctx.quadraticCurveTo(h.radius * 0.1, -h.radius * 0.31, -h.radius * 0.87, 0);
+            ctx.closePath();
+            ctx.fill();
+            ctx.restore();
+        } else if (h.kind === 'double_slash') {
+            ctx.save();
+            ctx.translate(h.x, h.y);
+            const elapsed = h.maxTimer - h.timer;
+            const slashIndex = Math.min(1, Math.floor(elapsed / h.slashInterval));
+            const slashProgress = (elapsed - slashIndex * h.slashInterval) / h.slashInterval;
+            ctx.globalAlpha = Math.max(0, 1 - slashProgress * 0.8);
+            ctx.rotate(h.angle + (slashIndex === 0 ? -0.28 : 0.28));
+            ctx.shadowColor = '#ffffff';
+            ctx.shadowBlur = 24;
+            ctx.fillStyle = '#050505';
+            ctx.beginPath();
+            ctx.moveTo(-h.radius, 0);
+            ctx.quadraticCurveTo(-h.radius * 0.12, -h.radius * 0.4, h.radius, 0);
+            ctx.quadraticCurveTo(h.radius * 0.12, -h.radius * 0.27, -h.radius, 0);
+            ctx.closePath();
+            ctx.fill();
+            ctx.fillStyle = '#ffffff';
+            ctx.beginPath();
+            ctx.moveTo(-h.radius * 0.92, 0);
+            ctx.quadraticCurveTo(-h.radius * 0.08, -h.radius * 0.37, h.radius * 0.92, 0);
+            ctx.quadraticCurveTo(h.radius * 0.08, -h.radius * 0.31, -h.radius * 0.92, 0);
+            ctx.closePath();
+            ctx.fill();
+            ctx.restore();
+        } else if (h.kind === 'meteor_warning') {
+            const progress = 1 - h.timer / h.maxTimer;
+            // Vòng tròn cảnh báo đỏ
+            ctx.beginPath();
+            ctx.arc(h.x, h.y, h.radius, 0, Math.PI * 2);
+            ctx.fillStyle = `rgba(239, 68, 68, ${0.12 + progress * 0.22})`;
+            ctx.fill();
+            ctx.lineWidth = 3;
+            ctx.strokeStyle = '#ef4444';
+            ctx.stroke();
+
+            // Vòng thu hẹp báo thời điểm va chạm
+            ctx.beginPath();
+            ctx.arc(h.x, h.y, h.radius * (1 - progress), 0, Math.PI * 2);
+            ctx.strokeStyle = '#fb923c';
+            ctx.lineWidth = 2;
+            ctx.stroke();
+
+            // Bóng thiên thạch khổng lồ lao xuống từ trên cao
+            const meteorY = h.y - (1 - progress) * 480;
+            const meteorR = 35 + progress * 45;
+            ctx.beginPath();
+            ctx.arc(h.x, meteorY, meteorR, 0, Math.PI * 2);
+            const mGrad = ctx.createRadialGradient(h.x, meteorY, 5, h.x, meteorY, meteorR);
+            mGrad.addColorStop(0, '#fef08a');
+            mGrad.addColorStop(0.5, '#f97316');
+            mGrad.addColorStop(1, '#7c2d12');
+            ctx.fillStyle = mGrad;
+            ctx.fill();
+        } else if (h.kind === 'explosion_zone') {
+            const alpha = h.timer / h.maxTimer;
+            ctx.save();
+            ctx.globalAlpha = alpha;
+            ctx.beginPath();
+            ctx.arc(h.x, h.y, h.radius, 0, Math.PI * 2);
+            ctx.fillStyle = h.color;
+            ctx.fill();
+            ctx.restore();
+        }
+    }
+
+    // 2. Vẽ Đạn kỹ năng
+    for (const p of projectiles) {
+        ctx.save();
+        if (p.kind === 'blue') {
+            // Vùng lực hút của Thương
+            ctx.beginPath();
+            ctx.arc(p.x, p.y, p.pullRadius, 0, Math.PI * 2);
+            ctx.strokeStyle = 'rgba(56, 189, 248, 0.25)';
+            ctx.setLineDash([6, 6]);
+            ctx.lineWidth = 1.5;
+            ctx.stroke();
+            ctx.setLineDash([]);
+
+            // Lõi cầu xanh Thương
+            const grad = ctx.createRadialGradient(p.x, p.y, 2, p.x, p.y, p.radius * 1.4);
+            grad.addColorStop(0, '#ffffff');
+            grad.addColorStop(0.4, '#38bdf8');
+            grad.addColorStop(1, 'rgba(2, 132, 199, 0)');
+            ctx.beginPath();
+            ctx.arc(p.x, p.y, p.radius * 1.4, 0, Math.PI * 2);
+            ctx.fillStyle = grad;
+            ctx.fill();
+        } else if (p.kind === 'red') {
+            // Cầu xung kích Hách rực đỏ
+            const grad = ctx.createRadialGradient(p.x, p.y, 2, p.x, p.y, p.radius * 1.5);
+            grad.addColorStop(0, '#ffffff');
+            grad.addColorStop(0.45, '#f43f5e');
+            grad.addColorStop(1, 'rgba(225, 29, 72, 0)');
+            ctx.beginPath();
+            ctx.arc(p.x, p.y, p.radius * 1.5, 0, Math.PI * 2);
+            ctx.fillStyle = grad;
+            ctx.fill();
+        } else if (p.kind === 'purple200') {
+            // Chùm cầu Hư Thức: Tử 200% khổng lồ
+            const grad = ctx.createRadialGradient(p.x, p.y, 8, p.x, p.y, p.radius * 1.35);
+            grad.addColorStop(0, '#ffffff');
+            grad.addColorStop(0.35, '#e879f9');
+            grad.addColorStop(0.75, '#9333ea');
+            grad.addColorStop(1, 'rgba(88, 28, 135, 0)');
+            ctx.beginPath();
+            ctx.arc(p.x, p.y, p.radius * 1.35, 0, Math.PI * 2);
+            ctx.fillStyle = grad;
+            ctx.fill();
+        } else if (p.kind === 'cursedShot') {
+            ctx.translate(p.x, p.y); ctx.rotate(p.angle);
+            ctx.shadowColor = p.color || '#fb7185'; ctx.shadowBlur = 18;
+            ctx.fillStyle = p.color || '#fb7185';
+            ctx.beginPath(); ctx.ellipse(0, 0, 27, 9, 0, 0, Math.PI * 2); ctx.fill();
+            ctx.fillStyle = '#ffffff'; ctx.beginPath(); ctx.ellipse(0, 0, 16, 3, 0, 0, Math.PI * 2); ctx.fill();
+            ctx.shadowBlur = 0;
+        } else if (p.kind === 'slash') {
+            // Đường trảm thẳng, dài và dày màu đỏ hồng.
+            ctx.translate(p.x, p.y);
+            ctx.rotate(p.angle);
+            ctx.shadowColor = '#fb7185';
+            ctx.shadowBlur = 22;
+            ctx.lineCap = 'round';
+            ctx.strokeStyle = 'rgba(251,113,133,0.28)';
+            ctx.lineWidth = 30;
+            ctx.beginPath(); ctx.moveTo(-58, 0); ctx.lineTo(58, 0); ctx.stroke();
+            ctx.strokeStyle = '#fb7185';
+            ctx.lineWidth = 12;
+            ctx.beginPath(); ctx.moveTo(-58, 0); ctx.lineTo(58, 0); ctx.stroke();
+            ctx.strokeStyle = '#fff1f2';
+            ctx.lineWidth = 3;
+            ctx.beginPath(); ctx.moveTo(-52, 0); ctx.lineTo(52, 0); ctx.stroke();
+            ctx.shadowBlur = 0;
+        } else if (p.kind === 'fuga') {
+            // Mũi tên lửa Khai: Fuga rực cháy
+            ctx.translate(p.x, p.y);
+            ctx.rotate(p.angle);
+            ctx.beginPath();
+            ctx.moveTo(42, 0);
+            ctx.lineTo(-30, -17);
+            ctx.lineTo(-19, 0);
+            ctx.lineTo(-30, 17);
+            ctx.closePath();
+            ctx.fillStyle = '#fb923c';
+            ctx.shadowColor = '#f97316';
+            ctx.shadowBlur = 18;
+            ctx.fill();
+
+            ctx.beginPath();
+            ctx.moveTo(34, 0);
+            ctx.lineTo(-19, -8);
+            ctx.lineTo(-19, 8);
+            ctx.closePath();
+            ctx.fillStyle = '#fef08a';
+            ctx.fill();
+            ctx.shadowBlur = 0;
+        }
+        ctx.restore();
+    }
+}
+
+function drawEffects() {
+    // Sóng xung kích
+    for (const sw of shockwaves) {
+        ctx.save();
+        ctx.beginPath();
+        ctx.arc(sw.x, sw.y, sw.r, 0, Math.PI * 2);
+        ctx.strokeStyle = sw.color;
+        ctx.globalAlpha = Math.max(0, sw.alpha);
+        ctx.lineWidth = 3;
+        ctx.stroke();
+        ctx.restore();
+    }
+
+    // Hạt ánh sáng (Particles)
+    for (const pt of particles) {
+        ctx.save();
+        ctx.globalAlpha = Math.max(0, pt.life / pt.maxLife);
+        ctx.fillStyle = pt.color;
+        ctx.beginPath();
+        ctx.arc(pt.x, pt.y, pt.size, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+    }
+
+    // Chữ nổi sát thương / hiệu ứng
+    for (const ft of floatingTexts) {
+        ctx.save();
+        ctx.globalAlpha = Math.min(1, (ft.life / ft.maxLife) * 1.4);
+        ctx.font = `900 ${ft.size}px "Be Vietnam Pro", sans-serif`;
+        ctx.textAlign = 'center';
+        ctx.fillStyle = '#000000';
+        ctx.fillText(ft.text, ft.x + 1.5, ft.y + 1.5);
+        ctx.fillStyle = ft.color;
+        ctx.fillText(ft.text, ft.x, ft.y);
+        ctx.restore();
+    }
+}
+
+/**
+ * ============================================================================
+ * 7. CẬP NHẬT GIAO DIỆN HUD & ĐIỀU KHIỂN LUỒNG GAME
+ * ============================================================================
+ */
+function updateHud() {
+    const p1 = fighters[0];
+    const p2 = fighters[1];
+    if (!p1 || !p2) return;
+
+    // Thanh máu P1 (Người chơi)
+    document.getElementById('p1HpText').textContent = `${Math.ceil(p1.hp)} / ${p1.maxHp}`;
+    document.getElementById('p1HpBar').style.width = `${(p1.hp / p1.maxHp) * 100}%`;
+
+    // Nội tại P1
+    if (p1.type === 'gojo') {
+        const dot = document.getElementById('p1PassiveDot');
+        const label = document.getElementById('p1PassiveName');
+        const bar = document.getElementById('p1PassiveBar');
+        if (p1.infinityReady) {
+            dot.className = 'w-2.5 h-2.5 rounded-full bg-cyan-400 shadow-[0_0_8px_#22d3ee]';
+            label.textContent = 'Vô Hạ Hạn: ĐANG KÍCH HOẠT';
+            bar.style.width = '100%';
+        } else {
+            dot.className = 'w-2.5 h-2.5 rounded-full bg-slate-500';
+            label.textContent = `Vô Hạ Hạn: Hồi (${p1.infinityCooldown.toFixed(1)}s)`;
+            bar.style.width = `${((p1.infinityMaxCd - p1.infinityCooldown) / p1.infinityMaxCd) * 100}%`;
+        }
+    } else {
+        document.getElementById('p1PassiveName').textContent = `Phản Chuyển Thuật Thức (+10 HP / 5s)`;
+        document.getElementById('p1PassiveBar').style.width = `${(p1.rctTimer / p1.rctInterval) * 100}%`;
+    }
+
+    // Thanh máu P2 (AI)
+    document.getElementById('p2HpText').textContent = `${Math.ceil(p2.hp)} / ${p2.maxHp}`;
+    document.getElementById('p2HpBar').style.width = `${(p2.hp / p2.maxHp) * 100}%`;
+
+    if (p2.type === 'gojo') {
+        const dot = document.getElementById('p2PassiveDot');
+        const label = document.getElementById('p2PassiveName');
+        const bar = document.getElementById('p2PassiveBar');
+        if (p2.infinityReady) {
+            dot.className = 'w-2.5 h-2.5 rounded-full bg-cyan-400 shadow-[0_0_8px_#22d3ee]';
+            label.textContent = 'Vô Hạ Hạn: KÍCH HOẠT';
+            bar.style.width = '100%';
+        } else {
+            dot.className = 'w-2.5 h-2.5 rounded-full bg-slate-500';
+            label.textContent = `Vô Hạ Hạn: ${p2.infinityCooldown.toFixed(1)}s`;
+            bar.style.width = `${((p2.infinityMaxCd - p2.infinityCooldown) / p2.infinityMaxCd) * 100}%`;
+        }
+    } else {
+        document.getElementById('p2PassiveName').textContent = `Phản Chuyển (+10 HP / 5s)`;
+        document.getElementById('p2PassiveBar').style.width = `${(p2.rctTimer / p2.rctInterval) * 100}%`;
+    }
+
+    // Thanh tích lãnh địa của cả hai đấu sĩ.
+    for (const [fighter, prefix] of [[p1, 'p1'], [p2, 'p2']]) {
+        const pct = Math.min(100, fighter.domainCharge / fighter.domainMaxCharge * 100);
+        document.getElementById(prefix + 'DomainBar').style.width = pct + '%';
+        document.getElementById(prefix + 'DomainText').textContent =
+            fighter.domainActive ? `ĐANG BÀNH TRƯỚNG • ${fighter.domainTimer.toFixed(1)}s` :
+            fighter.domainSkillLockTimer > 0 ? `CHỈ DÙNG HÁCH • ${fighter.domainSkillLockTimer.toFixed(1)}s` :
+            fighter.domainCooldown > 0 ? `HỒI ${fighter.domainCooldown.toFixed(1)}s` :
+            `${Math.floor(fighter.domainCharge)} / ${fighter.domainMaxCharge}`;
+    }
+
+    // Cập nhật hồi chiêu 3 ô kỹ năng dưới đáy màn hình
+    updateSkillSlot(1, p1.cd1, p1.maxCd1);
+    updateSkillSlot(2, p1.cd2, p1.maxCd2);
+    updateSkillSlot(3, p1.cd3, p1.maxCd3);
+
+    // Cập nhật bộ đếm hồi chiêu trên HUD của cả P1 và AI (P2)
+    updateHudSkillBadge('p1HudSkill1Cd', p1.cd1);
+    updateHudSkillBadge('p1HudSkill2Cd', p1.cd2);
+    updateHudSkillBadge('p1HudSkill3Cd', p1.cd3);
+
+    updateHudSkillBadge('p2HudSkill1Cd', p2.cd1);
+    updateHudSkillBadge('p2HudSkill2Cd', p2.cd2);
+    updateHudSkillBadge('p2HudSkill3Cd', p2.cd3);
+}
+
+function updateHudSkillBadge(elementId, cd) {
+    const el = document.getElementById(elementId);
+    if (!el) return;
+    if (cd > 0) {
+        el.textContent = `${cd.toFixed(1)}s`;
+        el.className = 'text-amber-400 tabular-nums';
+    } else {
+        el.textContent = 'OK';
+        el.className = 'text-emerald-400';
+    }
+}
+
+function updateSkillSlot(idx, cd, maxCd) {
+    const overlay = document.getElementById(`skill${idx}CdOverlay`);
+    const bar = document.getElementById(`skill${idx}Bar`);
+    if (cd > 0) {
+        overlay.classList.remove('hidden');
+        overlay.textContent = `${cd.toFixed(1)}s`;
+        bar.style.width = `${((maxCd - cd) / maxCd) * 100}%`;
+    } else {
+        overlay.classList.add('hidden');
+        bar.style.width = '100%';
+    }
+}
+
+function setupHudLabels(playerType) {
+    const p1Box = document.getElementById('p1HudBox');
+    const p2Box = document.getElementById('p2HudBox');
+
+    if (playerType === 'gojo') {
+        document.getElementById('p1Name').textContent = 'GOJO SATORU';
+        document.getElementById('p1Name').className = 'font-black text-base md:text-xl tracking-wide uppercase text-sky-300';
+        p1Box.style.borderColor = '#38bdf8';
+        document.getElementById('p1HpBar').className = 'h-full rounded-full transition-all duration-150 bg-gradient-to-r from-sky-500 to-cyan-300';
+
+        document.getElementById('p2Name').textContent = 'RYOMEN SUKUNA';
+        document.getElementById('p2Name').className = 'font-black text-base md:text-xl tracking-wide uppercase text-rose-400';
+        p2Box.style.borderColor = '#f43f5e';
+        document.getElementById('p2HpBar').className = 'h-full rounded-full transition-all duration-150 bg-gradient-to-l from-rose-600 to-orange-400 ml-auto';
+
+        document.getElementById('skill1Name').textContent = 'Thương (Blue)';
+        document.getElementById('skill1Name').className = 'font-extrabold text-xs md:text-sm text-center leading-tight mt-0.5 text-sky-300';
+        document.getElementById('skill2Name').textContent = 'Hách (Red)';
+        document.getElementById('skill2Name').className = 'font-extrabold text-xs md:text-sm text-center leading-tight mt-0.5 text-rose-400';
+        document.getElementById('skill3Name').textContent = 'Hư Thức: Tử 200%';
+        document.getElementById('skill3Name').className = 'font-extrabold text-xs md:text-sm text-center leading-tight mt-0.5 text-purple-300';
+
+        document.getElementById('p1HudSkill1Label').textContent = 'Thương';
+        document.getElementById('p1HudSkill2Label').textContent = 'Hách';
+        document.getElementById('p1HudSkill3Label').textContent = 'Tử 200%';
+
+        document.getElementById('p2HudSkill1Label').textContent = 'Trảm';
+        document.getElementById('p2HudSkill2Label').textContent = 'Fuga';
+        document.getElementById('p2HudSkill3Label').textContent = 'Thiên Thạch';
+    } else {
+        document.getElementById('p1Name').textContent = 'RYOMEN SUKUNA';
+        document.getElementById('p1Name').className = 'font-black text-base md:text-xl tracking-wide uppercase text-rose-400';
+        p1Box.style.borderColor = '#f43f5e';
+        document.getElementById('p1HpBar').className = 'h-full rounded-full transition-all duration-150 bg-gradient-to-r from-rose-600 to-orange-400';
+
+        document.getElementById('p2Name').textContent = 'GOJO SATORU';
+        document.getElementById('p2Name').className = 'font-black text-base md:text-xl tracking-wide uppercase text-sky-300';
+        p2Box.style.borderColor = '#38bdf8';
+        document.getElementById('p2HpBar').className = 'h-full rounded-full transition-all duration-150 bg-gradient-to-l from-sky-500 to-cyan-300 ml-auto';
+
+        document.getElementById('skill1Name').textContent = 'Trảm Không Gian';
+        document.getElementById('skill1Name').className = 'font-extrabold text-xs md:text-sm text-center leading-tight mt-0.5 text-rose-400';
+        document.getElementById('skill2Name').textContent = 'Cung Lửa (Fuga)';
+        document.getElementById('skill2Name').className = 'font-extrabold text-xs md:text-sm text-center leading-tight mt-0.5 text-orange-400';
+        document.getElementById('skill3Name').textContent = 'Triệu Hồi Thiên Thạch';
+        document.getElementById('skill3Name').className = 'font-extrabold text-xs md:text-sm text-center leading-tight mt-0.5 text-amber-300';
+
+        document.getElementById('p1HudSkill1Label').textContent = 'Trảm';
+        document.getElementById('p1HudSkill2Label').textContent = 'Fuga';
+        document.getElementById('p1HudSkill3Label').textContent = 'Thiên Thạch';
+
+        document.getElementById('p2HudSkill1Label').textContent = 'Thương';
+        document.getElementById('p2HudSkill2Label').textContent = 'Hách';
+        document.getElementById('p2HudSkill3Label').textContent = 'Tử 200%';
+    }
+}
+
+function startGame(charType) {
+    sound.init();
+    toggleControls(false);
+    aiDifficulty = document.getElementById("aiDifficulty").value;
+    selectedChar = charType;
+    const aiType = charType === 'gojo' ? 'sukuna' : 'gojo';
+
+    fighters = [
+        new Fighter(charType, true, width * 0.25, height * 0.5),
+        new Fighter(aiType, false, width * 0.75, height * 0.5)
+    ];
+    projectiles = [];
+    hazards = [];
+    particles = [];
+    floatingTexts = [];
+    shockwaves = [];
+    screenShake = 0;
+
+    setupHudLabels(charType);
+    document.getElementById('selectScreen').classList.add('hidden');
+    document.getElementById('gameOverScreen').classList.add('hidden');
+    document.getElementById('battleHud').classList.remove('hidden');
+
+    gameState = 'PLAYING';
+    showBanner("TRẬN CHIẾN BẮT ĐẦU!", "#38bdf8");
+}
+
+function endGame(loser) {
+    if (gameState === 'GAMEOVER') return;
+    gameState = 'GAMEOVER';
+    updateHud();
+
+    const winner = fighters.find(f => f !== loser);
+    const isPlayerWin = winner.isPlayer;
+
+    const badge = document.getElementById('resultBadge');
+    const title = document.getElementById('winnerTitle');
+    const sub = document.getElementById('winnerSubtitle');
+
+    if (isPlayerWin) {
+        badge.textContent = 'CHIẾN THẮNG TUYỆT ĐỐI';
+        badge.className = 'inline-block px-3 py-1 rounded-full text-xs font-black uppercase tracking-widest mb-3 bg-emerald-500/20 text-emerald-300';
+    } else {
+        badge.textContent = 'BẠI TRẬN TẠI SHIBUYA';
+        badge.className = 'inline-block px-3 py-1 rounded-full text-xs font-black uppercase tracking-widest mb-3 bg-rose-500/20 text-rose-300';
+    }
+
+    if (winner.type === 'gojo') {
+        title.textContent = 'GOJO SATORU CHIẾN THẮNG!';
+        title.className = 'text-3xl md:text-4xl font-black mb-2 uppercase text-sky-300 text-glow-blue';
+        sub.textContent = '"Trên trời dưới đất, duy ngã độc tôn."';
+    } else {
+        title.textContent = 'RYOMEN SUKUNA CHIẾN THẮNG!';
+        title.className = 'text-3xl md:text-4xl font-black mb-2 uppercase text-rose-400 text-glow-red';
+        sub.textContent = '"Ngươi làm tốt lắm. Ta sẽ không bao giờ quên ngươi đâu."';
+    }
+
+    setTimeout(() => {
+        document.getElementById('gameOverScreen').classList.remove('hidden');
+    }, 650);
+}
+
+function restartSameCharacter() {
+    startGame(selectedChar);
+}
+
+function returnToSelect() {
+    gameState = 'SELECT';
+    toggleControls(false);
+    document.getElementById('gameOverScreen').classList.add('hidden');
+    document.getElementById('battleHud').classList.add('hidden');
+    document.getElementById('selectScreen').classList.remove('hidden');
+}
+
+/**
+ * ============================================================================
+ * 8. VÒNG LẶP CHÍNH CỦA GAME (GAME LOOP)
+ * ============================================================================
+ */
+function gameLoop(timestamp) {
+    const dt = Math.min(0.05, (timestamp - lastTime) / 1000 || 0.016);
+    lastTime = timestamp;
+
+    ctx.save();
+    if (screenShake > 0) {
+        const sx = (Math.random() - 0.5) * screenShake;
+        const sy = (Math.random() - 0.5) * screenShake;
+        ctx.translate(sx, sy);
+    }
+
+    drawArena();
+
+    if (gameState === 'PLAYING' || gameState === 'GAMEOVER') {
+        drawDomainEffects();
+        if (gameState === 'PLAYING') {
+            fighters[0].update(dt, fighters[1]);
+            fighters[1].update(dt, fighters[0]);
+            updateProjectilesAndHazards(dt);
+            updateHud();
+        }
+        updateEffects(dt);
+
+        drawProjectilesAndHazards();
+        fighters.forEach(f => f.draw(ctx));
+        drawEffects();
+    }
+
+    ctx.restore();
+    requestAnimationFrame(gameLoop);
+}
+
+window.onload = function () {
+    lastTime = performance.now();
+    requestAnimationFrame(gameLoop);
+};
+</script>
+</body>
+</html>
